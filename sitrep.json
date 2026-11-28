@@ -1,54 +1,42 @@
 {
   "v": 1,
-  "date": "2026-11-27",
-  "dow": "FRI",
-  "label": "FRI 27 NOV 2026",
-  "generated": "2026-11-27T16:46:25-06:00",
+  "date": "2026-11-28",
+  "dow": "SAT",
+  "label": "SAT 28 NOV 2026",
+  "generated": "2026-11-28T16:46:09-06:00",
   "wake": "1700",
   "board": [
-    {
-      "t": "ALL DAY",
-      "what": "Payday"
-    },
-    {
-      "t": "ONGOING",
-      "what": "Days off (to FRI 2300)"
-    },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
       "t": "2300",
-      "what": "Work (to SAT 0700)"
+      "what": "Work (to SUN 0700)"
     },
     {
       "t": "2330",
       "what": "Overnight food order"
-    },
-    {
-      "t": "2330",
-      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Trade-in shipment due",
-      "note": "Get items shipped by 08 DEC or the 21-day offer lapses"
+      "what": "Daybreak Brief not building",
+      "note": "3 failure notices since FRI: draft rc=5 and date-rollover/DTG guard trips. Fix before tonight's run"
     },
     {
-      "what": "Store pickup survey",
-      "note": "Optional feedback request on recent order pickup. 2 min or skip"
+      "what": "Job application update",
+      "note": "Status email on a recent analyst application. 2 min to read"
     },
     {
       "what": "Inbox noise",
-      "note": "~26 of 30 recent threads are job alerts and Black Friday promos. 10-min unsubscribe sweep"
+      "note": "~25 of 30 recent threads are job alerts and Black Friday promos. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Ship trade-in items by 08 DEC",
-    "Clearance reinstatement",
-    "90-day sales sprint: one asset, one offer"
+    "Fix Daybreak date/DTG guards",
+    "90-day sales sprint: one asset, one offer",
+    "TEEX UXO200 paperwork"
   ],
   "standing": [
     "SDVOSB / VetCert registration",
@@ -89,72 +77,52 @@
     }
   ],
   "pt": {
-    "title": "Power + Carry",
-    "time": "45",
-    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
+    "title": "Long Ruck / Z2",
+    "time": "50",
+    "line": "45:00 incline walk · Core circuit",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
-      ],
-      [
         "A",
-        "Barbell deadlift",
-        "5×3 at ~70%, perfect reps only"
+        "Incline treadmill walk",
+        "45:00 Z2 (add light pack if back allows)"
       ],
       [
         "B",
-        "EMOM 10",
-        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
-      ],
-      [
-        "C",
-        "Farmer carry",
-        "4×40m heavy DBs"
-      ],
-      [
-        "D",
-        "McGill Big 3",
-        "standard sets"
+        "Core circuit ×3",
+        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
       ]
     ]
   },
   "dry": {
-    "title": "Movement",
-    "time": "20",
-    "line": "Step-off draws ×10 · Moving 9-grid ×3",
+    "title": "One-Handed",
+    "time": "15",
+    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
     "drills": [
       [
         "1",
-        "Lateral step + draw → 1",
-        "×10 each way"
+        "Strong-hand only on circle",
+        "×10"
       ],
       [
         "2",
-        "Walk-and-shoot, heel-toe, small circle",
+        "Weak-hand only on circle",
         "×10"
       ],
       [
         "3",
-        "9-grid while moving",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Slow-perfect finish",
+        "Hand transfer → WHO 1 shot",
         "×5"
       ]
     ]
   },
-  "quote": "Black Friday deals end Monday. Discipline never goes on sale, and it was never cheap.",
+  "quote": "The ruck doesn't care that it's Saturday, or how you feel about it. Be more like the ruck.",
   "widget": {
-    "head": "FRI 27 NOV",
-    "next": "1900  Eat a snack\n2300  Work (to SAT 0700)",
-    "focus": "Ship trade-in · Clearance · Sales sprint",
-    "pt": "Power + Carry · Deadlift 5×3 · Swings/Box EMOM",
-    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
-    "comms": "Ship trade-in by 08 DEC · Pickup survey",
+    "head": "SAT 28 NOV",
+    "next": "1900  Eat a snack\n2300  Work (to SUN 0700)",
+    "focus": "Fix Daybreak · Sales sprint · TEEX paperwork",
+    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core",
+    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
+    "comms": "Fix Daybreak build · Job app update",
     "updated": "upd 1646"
   }
 }
