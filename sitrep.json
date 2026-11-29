@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-11-28",
-  "dow": "SAT",
-  "label": "SAT 28 NOV 2026",
-  "generated": "2026-11-28T16:46:09-06:00",
+  "date": "2026-11-29",
+  "dow": "SUN",
+  "label": "SUN 29 NOV 2026",
+  "generated": "2026-11-29T16:45:53-06:00",
   "wake": "1700",
   "board": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "t": "2300",
-      "what": "Work (to SUN 0700)"
+      "what": "Work (to MON 0700)"
     },
     {
       "t": "2330",
@@ -21,22 +21,18 @@
   ],
   "comms": [
     {
-      "what": "Daybreak Brief not building",
-      "note": "3 failure notices since FRI: draft rc=5 and date-rollover/DTG guard trips. Fix before tonight's run"
-    },
-    {
-      "what": "Job application update",
-      "note": "Status email on a recent analyst application. 2 min to read"
+      "what": "Starred job leads",
+      "note": "3 starred security postings (SOC analyst, 2 director roles). Apply or archive; no deadlines listed"
     },
     {
       "what": "Inbox noise",
-      "note": "~25 of 30 recent threads are job alerts and Black Friday promos. 10-min unsubscribe sweep"
+      "note": "~28 of 30 recent threads are job alerts and Cyber Week promos. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Fix Daybreak date/DTG guards",
-    "90-day sales sprint: one asset, one offer",
-    "TEEX UXO200 paperwork"
+    "Triage 3 starred job leads",
+    "TEEX UXO200 paperwork",
+    "Notion → Obsidian vault migration"
   ],
   "standing": [
     "SDVOSB / VetCert registration",
@@ -77,52 +73,47 @@
     }
   ],
   "pt": {
-    "title": "Long Ruck / Z2",
-    "time": "50",
-    "line": "45:00 incline walk · Core circuit",
+    "title": "Rest + Reset",
+    "time": "15",
+    "line": "Walk the dogs · 15 min mobility",
     "blocks": [
       [
         "A",
-        "Incline treadmill walk",
-        "45:00 Z2 (add light pack if back allows)"
+        "Easy walk",
+        "20-30 min, no watch"
       ],
       [
         "B",
-        "Core circuit ×3",
-        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
+        "Mobility",
+        "15 min, whatever's tight"
       ]
     ]
   },
   "dry": {
-    "title": "One-Handed",
-    "time": "15",
-    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
+    "title": "Mental Rehearsal",
+    "time": "10",
+    "line": "Visualize 10 perfect draws · Weekly AAR",
     "drills": [
       [
         "1",
-        "Strong-hand only on circle",
+        "Eyes-closed visualization, full draw stroke",
         "×10"
       ],
       [
         "2",
-        "Weak-hand only on circle",
-        "×10"
-      ],
-      [
-        "3",
-        "Hand transfer → WHO 1 shot",
-        "×5"
+        "Review the week's par times, set next week's goal",
+        "5 min"
       ]
     ]
   },
-  "quote": "The ruck doesn't care that it's Saturday, or how you feel about it. Be more like the ruck.",
+  "quote": "Rest day is on the schedule. So is Monday. Only one of them asks permission.",
   "widget": {
-    "head": "SAT 28 NOV",
-    "next": "1900  Eat a snack\n2300  Work (to SUN 0700)",
-    "focus": "Fix Daybreak · Sales sprint · TEEX paperwork",
-    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core",
-    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
-    "comms": "Fix Daybreak build · Job app update",
-    "updated": "upd 1646"
+    "head": "SUN 29 NOV",
+    "next": "1900  Eat a snack\n2300  Work (to MON 0700)",
+    "focus": "Job leads · TEEX paperwork · Obsidian migration",
+    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
+    "dry": "Mental Rehearsal · 10 visualized draws · AAR",
+    "comms": "3 starred job leads · Unsub sweep",
+    "updated": "upd 1645"
   }
 }
