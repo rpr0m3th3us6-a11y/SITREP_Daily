@@ -1,37 +1,49 @@
 {
   "v": 1,
-  "date": "2026-11-29",
-  "dow": "SUN",
-  "label": "SUN 29 NOV 2026",
-  "generated": "2026-11-29T16:45:53-06:00",
+  "date": "2026-11-30",
+  "dow": "MON",
+  "label": "MON 30 NOV 2026",
+  "generated": "2026-11-30T16:46:45-06:00",
   "wake": "1700",
   "board": [
+    {
+      "t": "ALL DAY",
+      "what": "Bill due (TUE)"
+    },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
       "t": "2300",
-      "what": "Work (to MON 0700)"
+      "what": "Work (to TUE 0700)"
     },
     {
       "t": "2330",
       "what": "Overnight food order"
+    },
+    {
+      "t": "2330",
+      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Starred job leads",
-      "note": "3 starred security postings (SOC analyst, 2 director roles). Apply or archive; no deadlines listed"
+      "what": "Junk removal pickup",
+      "note": "Confirmed WED 02 DEC, 0830-1030 window; they call 25-30 min out"
+    },
+    {
+      "what": "Appointment",
+      "note": "WED 0900. Overlaps the pickup window; plan coverage or reschedule one"
     },
     {
       "what": "Inbox noise",
-      "note": "~28 of 30 recent threads are job alerts and Cyber Week promos. 10-min unsubscribe sweep"
+      "note": "~26 of 30 recent threads are job alerts and Cyber Monday promos. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Triage 3 starred job leads",
-    "TEEX UXO200 paperwork",
+    "Resolve WED AM pickup/appt overlap",
+    "Bill due TUE: pay before shift ends",
     "Notion → Obsidian vault migration"
   ],
   "standing": [
@@ -73,47 +85,72 @@
     }
   ],
   "pt": {
-    "title": "Rest + Reset",
-    "time": "15",
-    "line": "Walk the dogs · 15 min mobility",
+    "title": "Lower Strength",
+    "time": "45",
+    "line": "RDL 4×6 · Goblet 3×10 · Split squat 3×8",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row easy · glute bridge ×10 · bird dog ×6/side"
+      ],
+      [
         "A",
-        "Easy walk",
-        "20-30 min, no watch"
+        "Barbell RDL",
+        "4×6 moderate, stop 2 reps shy, brace every rep"
       ],
       [
         "B",
-        "Mobility",
-        "15 min, whatever's tight"
+        "DB goblet squat",
+        "3×10, 3-sec lower"
+      ],
+      [
+        "C",
+        "DB split squat",
+        "3×8/side"
+      ],
+      [
+        "D",
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Mental Rehearsal",
-    "time": "10",
-    "line": "Visualize 10 perfect draws · Weekly AAR",
+    "title": "Draw Fundamentals",
+    "time": "20",
+    "line": "Grip/index ×10 · Draw→1 ×10 · Slow-perfect ×5",
     "drills": [
       [
         "1",
-        "Eyes-closed visualization, full draw stroke",
+        "Grip + index from holster, no press",
         "×10"
       ],
       [
         "2",
-        "Review the week's par times, set next week's goal",
-        "5 min"
+        "Concealed draw → 1 on dual circle",
+        "×10"
+      ],
+      [
+        "3",
+        "Draw → 1, par 1.75s",
+        "×10"
+      ],
+      [
+        "4",
+        "Slow-perfect draws at 50%",
+        "×5"
       ]
     ]
   },
-  "quote": "Rest day is on the schedule. So is Monday. Only one of them asks permission.",
+  "quote": "Motivation calls in sick on Mondays. Discipline already clocked in and wrote it up.",
   "widget": {
-    "head": "SUN 29 NOV",
-    "next": "1900  Eat a snack\n2300  Work (to MON 0700)",
-    "focus": "Job leads · TEEX paperwork · Obsidian migration",
-    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
-    "dry": "Mental Rehearsal · 10 visualized draws · AAR",
-    "comms": "3 starred job leads · Unsub sweep",
-    "updated": "upd 1645"
+    "head": "MON 30 NOV",
+    "next": "1900  Eat a snack\n2300  Work (to TUE 0700)",
+    "focus": "WED AM clash · Bill due TUE · Obsidian vault",
+    "pt": "Lower Strength · RDL 4×6 · Goblet · Split squat",
+    "dry": "Draw Fundamentals · Grip/index ×10 · Draw→1 ×10",
+    "comms": "Junk pickup WED 0830 · Appt WED 0900",
+    "updated": "upd 1646"
   }
 }
