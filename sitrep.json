@@ -3,7 +3,7 @@
   "date": "2026-12-01",
   "dow": "TUE",
   "label": "TUE 01 DEC 2026",
-  "generated": "2026-12-01T16:46:14-06:00",
+  "generated": "2026-12-01T23:32:24-06:00",
   "wake": "1700",
   "board": [
     {
@@ -52,15 +52,18 @@
   "focus": [
     "Bill due today: pay before shift",
     "Check linked-account sign-in alert",
-    "Fiverr profile / gig listing"
+    "Update emergency contacts + beneficiaries"
   ],
   "standing": [
-    "SDVOSB / VetCert registration",
+    "Housing plan: lease, move, storage",
+    "Split shared accounts + subscriptions",
+    "Update emergency contacts + beneficiaries",
+    "Solo budget: rebuild from zero",
+    "Cash buffer: set auto-transfer",
+    "One targeted job app or contact",
     "Clearance reinstatement",
-    "90-day sales sprint: one asset, one offer",
-    "TEEX UXO200: VA funding paperwork",
-    "Notion → Obsidian vault migration",
-    "Fiverr profile / gig listing"
+    "SDVOSB / VetCert registration",
+    "TEEX UXO200: VA funding paperwork"
   ],
   "projects": [
     {
@@ -156,14 +159,33 @@
       ]
     ]
   },
-  "quote": "Discipline is doing the boring thing right when nobody's watching. On nights, that's everybody.",
+  "quote": "You don't rebuild the house in a night. You lay one straight brick, then show up tomorrow and lay another.",
   "widget": {
     "head": "TUE 01 DEC",
     "next": "1900  Eat a snack\n2300  Work (to WED 0700)",
-    "focus": "Bill due · Sign-in alert · Fiverr gig",
+    "focus": "Bill due · Sign-in alert · Emergency contacts",
     "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4",
     "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5",
     "comms": "Acct security alert · Form due",
-    "updated": "upd 1646"
-  }
+    "updated": "upd 2332",
+    "anchor": "▲ No-spend day"
+  },
+  "standing_parked": [
+    "SDVOSB / VetCert registration",
+    "Clearance reinstatement",
+    "90-day sales sprint: one asset, one offer",
+    "TEEX UXO200: VA funding paperwork",
+    "Notion → Obsidian vault migration",
+    "Fiverr profile / gig listing"
+  ],
+  "anchors": [
+    "Train before shift. No skips.",
+    "Real meal before work",
+    "In bed by 1300, phone across the room",
+    "Call or text one friend",
+    "10-min reset: room, laundry, dishes",
+    "20 min outside in daylight",
+    "No-spend day"
+  ],
+  "anchor": "No-spend day"
 }

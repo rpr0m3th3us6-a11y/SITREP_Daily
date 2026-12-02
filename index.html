@@ -233,6 +233,7 @@ details.fold[open]{padding-bottom:12px}
       <div class="stats" id="stats"></div>
       <button class="nextline" id="nextLine" data-go="reveille"></button>
       <div class="quote">
+        <p class="anchor" id="anchor" style="margin:0 0 8px;font:700 13px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)"></p>
         <p id="quote"></p>
         <button class="prov" id="prov" aria-label="Next question"><span class="k">ASK</span><span class="q" id="provQ"></span><span class="r">NEXT ›</span></button>
       </div>
@@ -615,6 +616,7 @@ function rNext(){
 }
 function rQuote(){
   $('#quote').textContent=feed.quote||'';
+  const an=$('#anchor'); if(an){an.textContent=feed.anchor?'Non-negotiable · '+feed.anchor:'';an.style.display=feed.anchor?'':'none'}
   const i=(((day.provI??doy()))%PROV.length+PROV.length)%PROV.length; $('#provQ').textContent=PROV[i];
 }
 function rBig3(){
