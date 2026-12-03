@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-02",
-  "dow": "WED",
-  "label": "WED 02 DEC 2026",
-  "generated": "2026-12-02T16:46:25-06:00",
+  "date": "2026-12-03",
+  "dow": "THU",
+  "label": "THU 03 DEC 2026",
+  "generated": "2026-12-03T16:46:12-06:00",
   "wake": "1700",
   "board": [
     {
@@ -21,26 +21,26 @@
   ],
   "comms": [
     {
-      "what": "Daybreak brief not building",
-      "note": "Final failed 2 runs (01 + 02 DEC); laptop ran on battery. Plug in on AC and rerun before next 0300 cycle"
+      "what": "Bill due",
+      "note": "Two card payment-due notices today. Pay or confirm autopay tonight"
+    },
+    {
+      "what": "Trade-in shipment",
+      "note": "Ship the sell-back item by MON 08 DEC or the quoted price expires"
     },
     {
       "what": "Subscription cleanup",
-      "note": "New free trial started via Google sign-in this morning. Decide keep or cancel before it converts; review connected-app access"
-    },
-    {
-      "what": "Bill due",
-      "note": "Auto-charge posts next business day. Confirm funds in checking"
+      "note": "Recurring records-site membership still active. Cancel if no longer needed"
     },
     {
       "what": "Inbox noise",
-      "note": "~22 of 30 recent threads are job-alert digests and holiday promos. 10-min unsubscribe sweep"
+      "note": "~24 of 30 recent threads are job alerts, news and holiday promos. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Daybreak: plug in on AC, rerun final",
-    "Free trial: keep or cancel tonight",
-    "Solo budget: rebuild from zero"
+    "Card payments: pay or confirm autopay",
+    "Trade-in: ship by MON 08 DEC",
+    "Cash buffer: set auto-transfer"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,79 +84,59 @@
     }
   ],
   "pt": {
-    "title": "Upper Push/Pull",
-    "time": "45",
-    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
+    "title": "Recovery + Zone 2",
+    "time": "40",
+    "line": "30:00 Z2 row · Mobility flow · Big 3",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
-      ],
-      [
         "A",
-        "DB bench press",
-        "4×8"
+        "Zone 2 row",
+        "30:00 conversational pace"
       ],
       [
         "B",
-        "1-arm DB row",
-        "4×10/side, braced on bench"
+        "Mobility flow",
+        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
       ],
       [
         "C",
-        "Half-kneeling KB press",
-        "3×8/side"
-      ],
-      [
-        "D",
-        "Suitcase carry 40#",
-        "4×40m/side (anti-lean core)"
-      ],
-      [
-        "E",
-        "Dead bug + side plank",
-        "3 rounds"
+        "McGill Big 3",
+        "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Reloads & Malfunctions",
-    "time": "20",
-    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
+    "title": "Trigger Control",
+    "time": "15",
+    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
     "drills": [
       [
         "1",
-        "Emergency reload with SIRT mag",
-        "×10"
+        "Wall drill, front sight focus",
+        "×20"
       ],
       [
         "2",
-        "Tap-rack-assess (simulated)",
+        "Dot-on-dot press, no disturbance",
         "×10"
       ],
       [
         "3",
-        "Draw → 1 → reload → 1",
-        "×5"
-      ],
-      [
-        "4",
-        "Slow-perfect reloads, eyes on threat",
-        "×5"
+        "Slow fire on small circle",
+        "×10"
       ]
     ]
   },
-  "quote": "Fix one thing a day. Some days it's the budget, some days it's the sink. Both count.",
+  "quote": "Rebuilding is mostly paperwork and push-ups. Do the next rep of each and stop waiting for the montage.",
   "widget": {
-    "head": "WED 02 DEC",
+    "head": "THU 03 DEC",
     "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Daybreak power · Trial decision · Solo budget",
-    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10",
-    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack ×10",
-    "comms": "Daybreak brief down · Trial to cancel",
+    "focus": "Pay cards · Ship trade-in · Cash buffer",
+    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flow",
+    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×10",
+    "comms": "Card payments due · Trade-in ship by 08 DEC",
     "updated": "upd 1646",
-    "anchor": "▲ Train before shift. No skips."
+    "anchor": "▲ Real meal before work"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -175,5 +155,5 @@
     "20 min outside in daylight",
     "No-spend day"
   ],
-  "anchor": "Train before shift. No skips."
+  "anchor": "Real meal before work"
 }
