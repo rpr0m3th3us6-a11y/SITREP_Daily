@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-03",
-  "dow": "THU",
-  "label": "THU 03 DEC 2026",
-  "generated": "2026-12-03T16:46:12-06:00",
+  "date": "2026-12-04",
+  "dow": "FRI",
+  "label": "FRI 04 DEC 2026",
+  "generated": "2026-12-04T16:46:30-06:00",
   "wake": "1700",
   "board": [
     {
@@ -15,32 +15,48 @@
       "what": "Eat a snack"
     },
     {
+      "t": "2300",
+      "what": "Work"
+    },
+    {
+      "t": "2330",
+      "what": "Overnight food order"
+    },
+    {
       "t": "2330",
       "what": "Homework block"
+    },
+    {
+      "t": "SAT ALL DAY",
+      "what": "TPG (Austin)"
+    },
+    {
+      "t": "SAT 0930",
+      "what": "Safety Committee"
     }
   ],
   "comms": [
     {
-      "what": "Bill due",
-      "note": "Two card payment-due notices today. Pay or confirm autopay tonight"
+      "what": "Onboarding paperwork",
+      "note": "Forms packet arrived (W-4, I-9 and more). Fill and return this week; answer the call request too"
     },
     {
-      "what": "Trade-in shipment",
-      "note": "Ship the sell-back item by MON 08 DEC or the quoted price expires"
+      "what": "Benefits notice",
+      "note": "Annual enrollment confirmation posted, marked action required. Review elections in the portal"
     },
     {
-      "what": "Subscription cleanup",
-      "note": "Recurring records-site membership still active. Cancel if no longer needed"
+      "what": "Daybreak brief",
+      "note": "Today's run built nothing: laptop on battery tripped pre-flight. Plug in before the next run"
     },
     {
       "what": "Inbox noise",
-      "note": "~24 of 30 recent threads are job alerts, news and holiday promos. 10-min unsubscribe sweep"
+      "note": "~22 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Card payments: pay or confirm autopay",
-    "Trade-in: ship by MON 08 DEC",
-    "Cash buffer: set auto-transfer"
+    "Onboarding forms: fill and return",
+    "Benefits elections: confirm",
+    "One targeted job app or contact"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,59 +100,74 @@
     }
   ],
   "pt": {
-    "title": "Recovery + Zone 2",
-    "time": "40",
-    "line": "30:00 Z2 row · Mobility flow · Big 3",
+    "title": "Power + Carry",
+    "time": "45",
+    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
+      ],
+      [
         "A",
-        "Zone 2 row",
-        "30:00 conversational pace"
+        "Barbell deadlift",
+        "5×3 at ~70%, perfect reps only"
       ],
       [
         "B",
-        "Mobility flow",
-        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
+        "EMOM 10",
+        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
       ],
       [
         "C",
+        "Farmer carry",
+        "4×40m heavy DBs"
+      ],
+      [
+        "D",
         "McGill Big 3",
         "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Trigger Control",
-    "time": "15",
-    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
+    "title": "Movement",
+    "time": "20",
+    "line": "Step-off draws ×10 · Moving 9-grid ×3",
     "drills": [
       [
         "1",
-        "Wall drill, front sight focus",
-        "×20"
+        "Lateral step + draw → 1",
+        "×10 each way"
       ],
       [
         "2",
-        "Dot-on-dot press, no disturbance",
+        "Walk-and-shoot, heel-toe, small circle",
         "×10"
       ],
       [
         "3",
-        "Slow fire on small circle",
-        "×10"
+        "9-grid while moving",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Slow-perfect finish",
+        "×5"
       ]
     ]
   },
-  "quote": "Rebuilding is mostly paperwork and push-ups. Do the next rep of each and stop waiting for the montage.",
+  "quote": "You don't rebuild a life in one push. You clear it like a building: one room, call it, move to the next.",
   "widget": {
-    "head": "THU 03 DEC",
-    "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Pay cards · Ship trade-in · Cash buffer",
-    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flow",
-    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×10",
-    "comms": "Card payments due · Trade-in ship by 08 DEC",
+    "head": "FRI 04 DEC",
+    "next": "1900  Eat a snack\n2300  Work",
+    "focus": "Onboarding forms · Benefits · One contact",
+    "pt": "Power + Carry · Deadlift 5×3 · Swing/Box EMOM",
+    "dry": "Movement · Step-off draws ×10 · Moving 9-grid",
+    "comms": "Onboarding forms · Benefits confirm",
     "updated": "upd 1646",
-    "anchor": "▲ Real meal before work"
+    "anchor": "▲ In bed by 1300, phone across the room"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -155,5 +186,5 @@
     "20 min outside in daylight",
     "No-spend day"
   ],
-  "anchor": "Real meal before work"
+  "anchor": "In bed by 1300, phone across the room"
 }
