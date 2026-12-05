@@ -1,14 +1,14 @@
 {
   "v": 1,
-  "date": "2026-12-04",
-  "dow": "FRI",
-  "label": "FRI 04 DEC 2026",
-  "generated": "2026-12-04T16:46:30-06:00",
+  "date": "2026-12-05",
+  "dow": "SAT",
+  "label": "SAT 05 DEC 2026",
+  "generated": "2026-12-05T16:46:25-06:00",
   "wake": "1700",
   "board": [
     {
-      "t": "ONGOING",
-      "what": "Weekend (to FRI 2300)"
+      "t": "ALL DAY",
+      "what": "TPG (Austin)"
     },
     {
       "t": "1900",
@@ -21,41 +21,29 @@
     {
       "t": "2330",
       "what": "Overnight food order"
-    },
-    {
-      "t": "2330",
-      "what": "Homework block"
-    },
-    {
-      "t": "SAT ALL DAY",
-      "what": "TPG (Austin)"
-    },
-    {
-      "t": "SAT 0930",
-      "what": "Safety Committee"
     }
   ],
   "comms": [
     {
-      "what": "Onboarding paperwork",
-      "note": "Forms packet arrived (W-4, I-9 and more). Fill and return this week; answer the call request too"
-    },
-    {
-      "what": "Benefits notice",
-      "note": "Annual enrollment confirmation posted, marked action required. Review elections in the portal"
-    },
-    {
       "what": "Daybreak brief",
-      "note": "Today's run built nothing: laptop on battery tripped pre-flight. Plug in before the next run"
+      "note": "Overnight runs failed: DNS pre-flight, draft stage rc=5, final 0 of 2 delivered. Check before tonight's run"
+    },
+    {
+      "what": "Subscription cleanup",
+      "note": "Career subscription payment failed. Keep (update billing) or cancel by 04 JAN"
+    },
+    {
+      "what": "Account statement",
+      "note": "Monthly checking statement posted. Review it against the solo budget"
     },
     {
       "what": "Inbox noise",
-      "note": "~22 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
+      "note": "~25 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Onboarding forms: fill and return",
-    "Benefits elections: confirm",
+    "Daybreak brief: fix pre-flight + draft fail",
+    "Career sub: keep or cancel by 04 JAN",
     "One targeted job app or contact"
   ],
   "standing": [
@@ -100,74 +88,54 @@
     }
   ],
   "pt": {
-    "title": "Power + Carry",
-    "time": "45",
-    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
+    "title": "Long Ruck / Z2",
+    "time": "50",
+    "line": "45:00 incline walk · Core circuit",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
-      ],
-      [
         "A",
-        "Barbell deadlift",
-        "5×3 at ~70%, perfect reps only"
+        "Incline treadmill walk",
+        "45:00 Z2 (add light pack if back allows)"
       ],
       [
         "B",
-        "EMOM 10",
-        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
-      ],
-      [
-        "C",
-        "Farmer carry",
-        "4×40m heavy DBs"
-      ],
-      [
-        "D",
-        "McGill Big 3",
-        "standard sets"
+        "Core circuit ×3",
+        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
       ]
     ]
   },
   "dry": {
-    "title": "Movement",
-    "time": "20",
-    "line": "Step-off draws ×10 · Moving 9-grid ×3",
+    "title": "One-Handed",
+    "time": "15",
+    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
     "drills": [
       [
         "1",
-        "Lateral step + draw → 1",
-        "×10 each way"
+        "Strong-hand only on circle",
+        "×10"
       ],
       [
         "2",
-        "Walk-and-shoot, heel-toe, small circle",
+        "Weak-hand only on circle",
         "×10"
       ],
       [
         "3",
-        "9-grid while moving",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Slow-perfect finish",
+        "Hand transfer → WHO 1 shot",
         "×5"
       ]
     ]
   },
-  "quote": "You don't rebuild a life in one push. You clear it like a building: one room, call it, move to the next.",
+  "quote": "Rebuilding is mostly paperwork and push-ups. Nobody films that part, which is exactly why it works.",
   "widget": {
-    "head": "FRI 04 DEC",
+    "head": "SAT 05 DEC",
     "next": "1900  Eat a snack\n2300  Work",
-    "focus": "Onboarding forms · Benefits · One contact",
-    "pt": "Power + Carry · Deadlift 5×3 · Swing/Box EMOM",
-    "dry": "Movement · Step-off draws ×10 · Moving 9-grid",
-    "comms": "Onboarding forms · Benefits confirm",
+    "focus": "Fix Daybreak · Sub: keep/cancel · One contact",
+    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core",
+    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
+    "comms": "Daybreak fails · Sub billing by 04 JAN",
     "updated": "upd 1646",
-    "anchor": "▲ In bed by 1300, phone across the room"
+    "anchor": "▲ Call or text one friend"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -186,5 +154,5 @@
     "20 min outside in daylight",
     "No-spend day"
   ],
-  "anchor": "In bed by 1300, phone across the room"
+  "anchor": "Call or text one friend"
 }
