@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-07",
-  "dow": "MON",
-  "label": "MON 07 DEC 2026",
-  "generated": "2026-12-07T16:46:10-06:00",
+  "date": "2026-12-08",
+  "dow": "TUE",
+  "label": "TUE 08 DEC 2026",
+  "generated": "2026-12-08T16:46:13-06:00",
   "wake": "1700",
   "board": [
     {
@@ -19,32 +19,40 @@
       "what": "Overnight food order"
     },
     {
-      "t": "2330",
+      "t": "WED 0000",
       "what": "Homework block"
+    },
+    {
+      "t": "WED 0700",
+      "what": "Weekend block starts (thru FRI)"
+    },
+    {
+      "t": "WED 0900",
+      "what": "Appointment"
     }
   ],
   "comms": [
     {
-      "what": "Daybreak brief",
-      "note": "Both overnight runs failed: draft stage rc=5, then DNS pre-flight didn't resolve. Nothing sent. Fix before tonight"
+      "what": "Account security",
+      "note": "Business Google account recovered + new sign-in this morning. Confirm it was you; if not, lock it down now"
+    },
+    {
+      "what": "Bill due",
+      "note": "Due FRI 11 DEC. Pay or confirm autopay"
     },
     {
       "what": "Insurance EOB",
       "note": "Claim processed, EOB posted. Review in portal, file it"
     },
     {
-      "what": "Benefits notice",
-      "note": "Open season eligibility-doc requirement. Skim, act only if changing coverage"
-    },
-    {
       "what": "Inbox noise",
-      "note": "~22 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
+      "note": "~20 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Daybreak: fix DNS + draft stage",
-    "Insurance EOB: review + file",
-    "TEEX UXO200: VA funding paperwork"
+    "Confirm account sign-in was you",
+    "Bill due FRI: pay or autopay",
+    "Housing plan: lease, move, storage"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -88,74 +96,79 @@
     }
   ],
   "pt": {
-    "title": "Lower Strength",
-    "time": "45",
-    "line": "RDL 4×6 · Goblet 3×10 · Split squat 3×8",
+    "title": "Engine + Trunk",
+    "time": "40",
+    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
     "blocks": [
       [
         "W",
         "Warm-up",
-        "5:00 row easy · glute bridge ×10 · bird dog ×6/side"
+        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
       ],
       [
         "A",
         "Barbell RDL",
-        "4×6 moderate, stop 2 reps shy, brace every rep"
+        "4×6 moderate, crisp hinge"
       ],
       [
         "B",
-        "DB goblet squat",
-        "3×10, 3-sec lower"
+        "4 rounds",
+        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
       ],
       [
         "C",
-        "DB split squat",
-        "3×8/side"
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
       ],
       [
         "D",
-        "McGill Big 3",
-        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+        "Cooldown",
+        "5 min walk · couch stretch 60s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Draw Fundamentals",
+    "title": "Draw & Transition",
     "time": "20",
-    "line": "Grip/index ×10 · Draw→1 ×10 · Slow-perfect ×5",
+    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
     "drills": [
       [
         "1",
-        "Grip + index from holster, no press",
-        "×10"
-      ],
-      [
-        "2",
         "Concealed draw → 1 on dual circle",
         "×10"
       ],
       [
+        "2",
+        "Draw → 2 shots on circle",
+        "×5"
+      ],
+      [
         "3",
-        "Draw → 1, par 1.75s",
-        "×10"
+        "9-grid: call 2 random numbers",
+        "3 strings of 5"
       ],
       [
         "4",
-        "Slow-perfect draws at 50%",
+        "Stress block: 10 air squats → draw → 2",
+        "×5"
+      ],
+      [
+        "5",
+        "Slow-perfect finish, 50% speed",
         "×5"
       ]
     ]
   },
-  "quote": "Fix the zero before you chase the group. Then send rounds every day like it's boring. It is. That's the point.",
+  "quote": "Rebuilding is mostly paperwork and push-ups. Do today's share of both and leave the rest for tomorrow's guy.",
   "widget": {
-    "head": "MON 07 DEC",
+    "head": "TUE 08 DEC",
     "next": "1900  Eat a snack\n2300  Work",
-    "focus": "Fix Daybreak · Review EOB · TEEX paperwork",
-    "pt": "Lower Strength · RDL 4×6 · Goblet 3×10 · SS 3×8",
-    "dry": "Draw Fundamentals · Grip/index ×10 · Draw→1 ×10",
-    "comms": "Daybreak failed · Insurance EOB",
+    "focus": "Check sign-in · Pay bill · Housing plan",
+    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4",
+    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5",
+    "comms": "Account sign-in alert · Bill due FRI",
     "updated": "upd 1646",
-    "anchor": "▲ 20 min outside in daylight"
+    "anchor": "▲ No-spend day"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -175,5 +188,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "20 min outside in daylight"
+  "anchor": "No-spend day"
 }
