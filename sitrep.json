@@ -1,40 +1,48 @@
 {
   "v": 1,
-  "date": "2026-12-10",
-  "dow": "THU",
-  "label": "THU 10 DEC 2026",
-  "generated": "2026-12-10T16:46:05-06:00",
+  "date": "2026-12-11",
+  "dow": "FRI",
+  "label": "FRI 11 DEC 2026",
+  "generated": "2026-12-11T16:47:40-06:00",
   "wake": "1700",
   "board": [
     {
       "t": "ONGOING",
-      "what": "Weekend block (thru FRI)"
+      "what": "Weekend block (ends 2300)"
+    },
+    {
+      "t": "ALL DAY",
+      "what": "Payday"
     },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
-      "t": "2330",
-      "what": "Homework block"
+      "t": "2300",
+      "what": "Work shift"
     },
     {
-      "t": "FRI ALL DAY",
-      "what": "Payday"
+      "t": "2330",
+      "what": "Overnight food order"
+    },
+    {
+      "t": "2330",
+      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Policy notice",
-      "note": "New coverage option still open. Review in portal, accept or skip"
+      "what": "Four Seasons schedule",
+      "note": "Week of 14 Dec posted. Review for day-off changes before Monday"
     },
     {
-      "what": "Travel booking",
-      "note": "Forwarded reservation in inbox. Confirm dates or cancel"
+      "what": "Daybreak Brief: build failed",
+      "note": "Draft + final held, host on battery. Put on AC, check run before 0435"
     },
     {
-      "what": "Benefits notice",
-      "note": "Employer program reminder. Optional, decide enroll or ignore"
+      "what": "Account admin",
+      "note": "Action-required form in inbox. Complete to avoid a lapse"
     },
     {
       "what": "Inbox noise",
@@ -42,7 +50,7 @@
     }
   ],
   "focus": [
-    "Review coverage option in portal",
+    "Review week-of-14 Dec schedule",
     "Update emergency contacts + beneficiaries",
     "Solo budget: rebuild from zero"
   ],
@@ -88,59 +96,74 @@
     }
   ],
   "pt": {
-    "title": "Recovery + Zone 2",
-    "time": "40",
-    "line": "30:00 Z2 row · Mobility flow · Big 3",
+    "title": "Power + Carry",
+    "time": "45",
+    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
+      ],
+      [
         "A",
-        "Zone 2 row",
-        "30:00 conversational pace"
+        "Barbell deadlift",
+        "5×3 at ~70%, perfect reps only"
       ],
       [
         "B",
-        "Mobility flow",
-        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
+        "EMOM 10",
+        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
       ],
       [
         "C",
+        "Farmer carry",
+        "4×40m heavy DBs"
+      ],
+      [
+        "D",
         "McGill Big 3",
         "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Trigger Control",
-    "time": "15",
-    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
+    "title": "Movement",
+    "time": "20",
+    "line": "Step-off draws ×10 · Moving 9-grid ×3",
     "drills": [
       [
         "1",
-        "Wall drill, front sight focus",
-        "×20"
+        "Lateral step + draw → 1",
+        "×10 each way"
       ],
       [
         "2",
-        "Dot-on-dot press, no disturbance",
+        "Walk-and-shoot, heel-toe, small circle",
         "×10"
       ],
       [
         "3",
-        "Slow fire on small circle",
-        "×10"
+        "9-grid while moving",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Slow-perfect finish",
+        "×5"
       ]
     ]
   },
-  "quote": "Rebuilds don't come with a ribbon. They come with a checklist, a sore back, and the same alarm tomorrow.",
+  "quote": "Payday is a resupply, not a victory. Log it, budget it, move out.",
   "widget": {
-    "head": "THU 10 DEC",
-    "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Coverage option · Beneficiaries · Solo budget",
-    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flow",
-    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×10",
-    "comms": "Policy notice · Travel booking: confirm",
-    "updated": "upd 1646",
-    "anchor": "▲ Train before shift. No skips."
+    "head": "FRI 11 DEC",
+    "next": "1900  Eat a snack\n2300  Work shift",
+    "focus": "Check schedule · Beneficiaries · Solo budget",
+    "pt": "Power + Carry · Deadlift 5×3",
+    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
+    "comms": "FS schedule posted · Daybreak build fail",
+    "updated": "upd 1647",
+    "anchor": "▲ Real meal before work"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -160,5 +183,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Train before shift. No skips."
+  "anchor": "Real meal before work"
 }
