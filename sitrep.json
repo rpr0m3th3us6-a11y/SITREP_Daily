@@ -1,19 +1,11 @@
 {
   "v": 1,
-  "date": "2026-12-11",
-  "dow": "FRI",
-  "label": "FRI 11 DEC 2026",
-  "generated": "2026-12-11T16:47:40-06:00",
+  "date": "2026-12-12",
+  "dow": "SAT",
+  "label": "SAT 12 DEC 2026",
+  "generated": "2026-12-12T16:47:43-06:00",
   "wake": "1700",
   "board": [
-    {
-      "t": "ONGOING",
-      "what": "Weekend block (ends 2300)"
-    },
-    {
-      "t": "ALL DAY",
-      "what": "Payday"
-    },
     {
       "t": "1900",
       "what": "Eat a snack"
@@ -25,34 +17,30 @@
     {
       "t": "2330",
       "what": "Overnight food order"
-    },
-    {
-      "t": "2330",
-      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Four Seasons schedule",
-      "note": "Week of 14 Dec posted. Review for day-off changes before Monday"
-    },
-    {
-      "what": "Daybreak Brief: build failed",
-      "note": "Draft + final held, host on battery. Put on AC, check run before 0435"
+      "what": "Card statement ready",
+      "note": "December statement posted with important notices. Review terms + due date"
     },
     {
       "what": "Account admin",
-      "note": "Action-required form in inbox. Complete to avoid a lapse"
+      "note": "Credit account alert: limit change reported. Check the alert and update the budget"
+    },
+    {
+      "what": "LinkedIn: 1 new message",
+      "note": "Someone reached out. Check if it's a real lead and reply within 24h"
     },
     {
       "what": "Inbox noise",
-      "note": "~25 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
+      "note": "~22 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Review week-of-14 Dec schedule",
-    "Update emergency contacts + beneficiaries",
-    "Solo budget: rebuild from zero"
+    "Review statement notices",
+    "Cash buffer: set auto-transfer",
+    "One targeted job app or contact"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -96,74 +84,54 @@
     }
   ],
   "pt": {
-    "title": "Power + Carry",
-    "time": "45",
-    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
+    "title": "Long Ruck / Z2",
+    "time": "50",
+    "line": "45:00 incline walk · Core circuit",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
-      ],
-      [
         "A",
-        "Barbell deadlift",
-        "5×3 at ~70%, perfect reps only"
+        "Incline treadmill walk",
+        "45:00 Z2 (add light pack if back allows)"
       ],
       [
         "B",
-        "EMOM 10",
-        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
-      ],
-      [
-        "C",
-        "Farmer carry",
-        "4×40m heavy DBs"
-      ],
-      [
-        "D",
-        "McGill Big 3",
-        "standard sets"
+        "Core circuit ×3",
+        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
       ]
     ]
   },
   "dry": {
-    "title": "Movement",
-    "time": "20",
-    "line": "Step-off draws ×10 · Moving 9-grid ×3",
+    "title": "One-Handed",
+    "time": "15",
+    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
     "drills": [
       [
         "1",
-        "Lateral step + draw → 1",
-        "×10 each way"
+        "Strong-hand only on circle",
+        "×10"
       ],
       [
         "2",
-        "Walk-and-shoot, heel-toe, small circle",
+        "Weak-hand only on circle",
         "×10"
       ],
       [
         "3",
-        "9-grid while moving",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Slow-perfect finish",
+        "Hand transfer → WHO 1 shot",
         "×5"
       ]
     ]
   },
-  "quote": "Payday is a resupply, not a victory. Log it, budget it, move out.",
+  "quote": "Squared away isn't a mood. It's a checklist you keep running after the mood leaves.",
   "widget": {
-    "head": "FRI 11 DEC",
+    "head": "SAT 12 DEC",
     "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Check schedule · Beneficiaries · Solo budget",
-    "pt": "Power + Carry · Deadlift 5×3",
-    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
-    "comms": "FS schedule posted · Daybreak build fail",
+    "focus": "Statement notices · Cash buffer · One job app",
+    "pt": "Long Ruck / Z2 · 45:00 incline walk",
+    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
+    "comms": "Card statement ready · LinkedIn msg",
     "updated": "upd 1647",
-    "anchor": "▲ Real meal before work"
+    "anchor": "▲ In bed by 1300, phone across the room"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -183,5 +151,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Real meal before work"
+  "anchor": "In bed by 1300, phone across the room"
 }
