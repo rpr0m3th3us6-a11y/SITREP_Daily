@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-13",
-  "dow": "SUN",
-  "label": "SUN 13 DEC 2026",
-  "generated": "2026-12-13T16:47:38-06:00",
+  "date": "2026-12-14",
+  "dow": "MON",
+  "label": "MON 14 DEC 2026",
+  "generated": "2026-12-14T16:47:34-06:00",
   "wake": "1700",
   "board": [
     {
@@ -17,25 +17,33 @@
     {
       "t": "2330",
       "what": "Overnight food order"
+    },
+    {
+      "t": "2330",
+      "what": "Homework block"
+    },
+    {
+      "t": "TUE 0830",
+      "what": "Pet care"
     }
   ],
   "comms": [
     {
-      "what": "Card statement ready",
-      "note": "December statement posted with important notices. Review terms + due date"
+      "what": "Daybreak pipeline down",
+      "note": "Both runs failed: CLI logged out. Re-auth before tonight's 0100 run"
     },
     {
-      "what": "Account security notice",
-      "note": "App store purchase verification moving to biometrics. Confirm your settings"
+      "what": "Account admin",
+      "note": "Business registered-agent payment flagged as failed. Verify by logging in directly, not via the email link"
     },
     {
-      "what": "Inbox noise",
-      "note": "~26 of 30 recent threads are job alerts, retail and news. 10-min unsubscribe sweep"
+      "what": "Security alerts",
+      "note": "Card alert + new sign-in on a linked account. Confirm both were you"
     }
   ],
   "focus": [
-    "Review statement notices",
-    "One targeted job app or contact",
+    "Re-auth Daybreak CLI before 0100",
+    "Verify registered-agent payment (direct login)",
     "Clearance reinstatement"
   ],
   "standing": [
@@ -80,49 +88,74 @@
     }
   ],
   "pt": {
-    "title": "Rest + Reset",
-    "time": "15",
-    "line": "Walk the dogs · 15 min mobility",
+    "title": "Lower Strength",
+    "time": "45",
+    "line": "RDL 4×6 · Goblet 3×10 · Split squat 3×8",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row easy · glute bridge ×10 · bird dog ×6/side"
+      ],
+      [
         "A",
-        "Easy walk",
-        "20-30 min, no watch"
+        "Barbell RDL",
+        "4×6 moderate, stop 2 reps shy, brace every rep"
       ],
       [
         "B",
-        "Mobility",
-        "15 min, whatever's tight"
+        "DB goblet squat",
+        "3×10, 3-sec lower"
+      ],
+      [
+        "C",
+        "DB split squat",
+        "3×8/side"
+      ],
+      [
+        "D",
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Mental Rehearsal",
-    "time": "10",
-    "line": "Visualize 10 perfect draws · Weekly AAR",
+    "title": "Draw Fundamentals",
+    "time": "20",
+    "line": "Grip/index ×10 · Draw→1 ×10 · Slow-perfect ×5",
     "drills": [
       [
         "1",
-        "Eyes-closed visualization, full draw stroke",
+        "Grip + index from holster, no press",
         "×10"
       ],
       [
         "2",
-        "Review the week's par times, set next week's goal",
-        "5 min"
+        "Concealed draw → 1 on dual circle",
+        "×10"
+      ],
+      [
+        "3",
+        "Draw → 1, par 1.75s",
+        "×10"
+      ],
+      [
+        "4",
+        "Slow-perfect draws at 50%",
+        "×5"
       ]
     ]
   },
-  "quote": "Rebuilding is mostly unglamorous: same boots, same route, one more mile than the excuse wanted.",
+  "quote": "Rebuilding isn't a comeback montage; it's setting the next block level, then showing up tomorrow with the trowel.",
   "widget": {
-    "head": "SUN 13 DEC",
+    "head": "MON 14 DEC",
     "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Statement · One job app · Clearance reinstatement",
-    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
-    "dry": "Mental Rehearsal · Visualize 10 perfect draws",
-    "comms": "Card statement ready · Account security notice",
+    "focus": "Daybreak re-auth · Agent payment · Clearance",
+    "pt": "Lower Strength · RDL 4×6 · Goblet 3×10 · Split…",
+    "dry": "Draw Fundamentals · Grip/index ×10 · Draw→1 ×10…",
+    "comms": "Daybreak down · Account admin",
     "updated": "upd 1647",
-    "anchor": "▲ Call or text one friend"
+    "anchor": "▲ 10-min reset: room, laundry, dishes"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -142,5 +175,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Call or text one friend"
+  "anchor": "10-min reset: room, laundry, dishes"
 }
