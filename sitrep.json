@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-14",
-  "dow": "MON",
-  "label": "MON 14 DEC 2026",
-  "generated": "2026-12-14T16:47:34-06:00",
+  "date": "2026-12-15",
+  "dow": "TUE",
+  "label": "TUE 15 DEC 2026",
+  "generated": "2026-12-15T16:47:40-06:00",
   "wake": "1700",
   "board": [
     {
@@ -19,32 +19,36 @@
       "what": "Overnight food order"
     },
     {
-      "t": "2330",
+      "t": "WED 0000",
       "what": "Homework block"
     },
     {
-      "t": "TUE 0830",
-      "what": "Pet care"
+      "t": "WED 0700",
+      "what": "Weekend / work block"
+    },
+    {
+      "t": "WED 0900",
+      "what": "Appointment (check-in forms due before)"
     }
   ],
   "comms": [
     {
-      "what": "Daybreak pipeline down",
-      "note": "Both runs failed: CLI logged out. Re-auth before tonight's 0100 run"
+      "what": "Security alert",
+      "note": "Google blocked a sign-in using your password. Change it + check activity tonight, via direct login"
     },
     {
-      "what": "Account admin",
-      "note": "Business registered-agent payment flagged as failed. Verify by logging in directly, not via the email link"
+      "what": "Job lead: interview invite",
+      "note": "Defense Analyst application moved forward. Complete the interview step"
     },
     {
-      "what": "Security alerts",
-      "note": "Card alert + new sign-in on a linked account. Confirm both were you"
+      "what": "Budget check",
+      "note": "Low-balance alert + 2 card statements ready. Review before due dates"
     }
   ],
   "focus": [
-    "Re-auth Daybreak CLI before 0100",
-    "Verify registered-agent payment (direct login)",
-    "Clearance reinstatement"
+    "Change Google password, check activity",
+    "Complete Defense Analyst interview",
+    "SDVOSB / VetCert registration"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -88,74 +92,79 @@
     }
   ],
   "pt": {
-    "title": "Lower Strength",
-    "time": "45",
-    "line": "RDL 4×6 · Goblet 3×10 · Split squat 3×8",
+    "title": "Engine + Trunk",
+    "time": "40",
+    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
     "blocks": [
       [
         "W",
         "Warm-up",
-        "5:00 row easy · glute bridge ×10 · bird dog ×6/side"
+        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
       ],
       [
         "A",
         "Barbell RDL",
-        "4×6 moderate, stop 2 reps shy, brace every rep"
+        "4×6 moderate, crisp hinge"
       ],
       [
         "B",
-        "DB goblet squat",
-        "3×10, 3-sec lower"
+        "4 rounds",
+        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
       ],
       [
         "C",
-        "DB split squat",
-        "3×8/side"
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
       ],
       [
         "D",
-        "McGill Big 3",
-        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+        "Cooldown",
+        "5 min walk · couch stretch 60s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Draw Fundamentals",
+    "title": "Draw & Transition",
     "time": "20",
-    "line": "Grip/index ×10 · Draw→1 ×10 · Slow-perfect ×5",
+    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
     "drills": [
       [
         "1",
-        "Grip + index from holster, no press",
-        "×10"
-      ],
-      [
-        "2",
         "Concealed draw → 1 on dual circle",
         "×10"
       ],
       [
+        "2",
+        "Draw → 2 shots on circle",
+        "×5"
+      ],
+      [
         "3",
-        "Draw → 1, par 1.75s",
-        "×10"
+        "9-grid: call 2 random numbers",
+        "3 strings of 5"
       ],
       [
         "4",
-        "Slow-perfect draws at 50%",
+        "Stress block: 10 air squats → draw → 2",
+        "×5"
+      ],
+      [
+        "5",
+        "Slow-perfect finish, 50% speed",
         "×5"
       ]
     ]
   },
-  "quote": "Rebuilding isn't a comeback montage; it's setting the next block level, then showing up tomorrow with the trowel.",
+  "quote": "The plan is boring on purpose: square away the next task, sleep, repeat. Momentum doesn't need a soundtrack.",
   "widget": {
-    "head": "MON 14 DEC",
+    "head": "TUE 15 DEC",
     "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Daybreak re-auth · Agent payment · Clearance",
-    "pt": "Lower Strength · RDL 4×6 · Goblet 3×10 · Split…",
-    "dry": "Draw Fundamentals · Grip/index ×10 · Draw→1 ×10…",
-    "comms": "Daybreak down · Account admin",
+    "focus": "Secure Google · Analyst interview · VetCert",
+    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4 · M…",
+    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5 · 9-…",
+    "comms": "Security alert · Interview invite",
     "updated": "upd 1647",
-    "anchor": "▲ 10-min reset: room, laundry, dishes"
+    "anchor": "▲ 20 min outside in daylight"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -175,5 +184,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "10-min reset: room, laundry, dishes"
+  "anchor": "20 min outside in daylight"
 }
