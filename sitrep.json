@@ -1,54 +1,46 @@
 {
   "v": 1,
-  "date": "2026-12-15",
-  "dow": "TUE",
-  "label": "TUE 15 DEC 2026",
-  "generated": "2026-12-15T16:47:40-06:00",
+  "date": "2026-12-16",
+  "dow": "WED",
+  "label": "WED 16 DEC 2026",
+  "generated": "2026-12-16T16:47:51-06:00",
   "wake": "1700",
   "board": [
+    {
+      "t": "ONGOING",
+      "what": "Weekend: off until FRI 2300 shift"
+    },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
-      "t": "2300",
-      "what": "Work shift"
-    },
-    {
       "t": "2330",
-      "what": "Overnight food order"
-    },
-    {
-      "t": "WED 0000",
       "what": "Homework block"
-    },
-    {
-      "t": "WED 0700",
-      "what": "Weekend / work block"
-    },
-    {
-      "t": "WED 0900",
-      "what": "Appointment (check-in forms due before)"
     }
   ],
   "comms": [
     {
-      "what": "Security alert",
-      "note": "Google blocked a sign-in using your password. Change it + check activity tonight, via direct login"
+      "what": "Four Seasons schedule request",
+      "note": "Reply on availability: FRI 2300–0700 and an early 2100 start SAT 26 DEC"
     },
     {
-      "what": "Job lead: interview invite",
-      "note": "Defense Analyst application moved forward. Complete the interview step"
+      "what": "Job lead: interview step",
+      "note": "micro1 AI interview reminder (starred). Complete it this shift"
     },
     {
-      "what": "Budget check",
-      "note": "Low-balance alert + 2 card statements ready. Review before due dates"
+      "what": "Benefits notice",
+      "note": "New plan message in insurer portal + a charge posts next business day. Review tonight"
+    },
+    {
+      "what": "Inbox noise",
+      "note": "~20 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
     }
   ],
   "focus": [
-    "Change Google password, check activity",
-    "Complete Defense Analyst interview",
-    "SDVOSB / VetCert registration"
+    "Reply to Four Seasons schedule request",
+    "Complete micro1 interview step",
+    "TEEX UXO200: VA funding paperwork"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -92,79 +84,79 @@
     }
   ],
   "pt": {
-    "title": "Engine + Trunk",
-    "time": "40",
-    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
+    "title": "Upper Push/Pull",
+    "time": "45",
+    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
     "blocks": [
       [
         "W",
         "Warm-up",
-        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
+        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
       ],
       [
         "A",
-        "Barbell RDL",
-        "4×6 moderate, crisp hinge"
+        "DB bench press",
+        "4×8"
       ],
       [
         "B",
-        "4 rounds",
-        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
+        "1-arm DB row",
+        "4×10/side, braced on bench"
       ],
       [
         "C",
-        "McGill Big 3",
-        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+        "Half-kneeling KB press",
+        "3×8/side"
       ],
       [
         "D",
-        "Cooldown",
-        "5 min walk · couch stretch 60s/side"
+        "Suitcase carry 40#",
+        "4×40m/side (anti-lean core)"
+      ],
+      [
+        "E",
+        "Dead bug + side plank",
+        "3 rounds"
       ]
     ]
   },
   "dry": {
-    "title": "Draw & Transition",
+    "title": "Reloads & Malfunctions",
     "time": "20",
-    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
+    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
     "drills": [
       [
         "1",
-        "Concealed draw → 1 on dual circle",
+        "Emergency reload with SIRT mag",
         "×10"
       ],
       [
         "2",
-        "Draw → 2 shots on circle",
-        "×5"
+        "Tap-rack-assess (simulated)",
+        "×10"
       ],
       [
         "3",
-        "9-grid: call 2 random numbers",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Stress block: 10 air squats → draw → 2",
+        "Draw → 1 → reload → 1",
         "×5"
       ],
       [
-        "5",
-        "Slow-perfect finish, 50% speed",
+        "4",
+        "Slow-perfect reloads, eyes on threat",
         "×5"
       ]
     ]
   },
-  "quote": "The plan is boring on purpose: square away the next task, sleep, repeat. Momentum doesn't need a soundtrack.",
+  "quote": "Rebuilding is mostly paperwork and push-ups. Neither one cares how you feel about it, which is the good news.",
   "widget": {
-    "head": "TUE 15 DEC",
-    "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Secure Google · Analyst interview · VetCert",
-    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4 · M…",
-    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5 · 9-…",
-    "comms": "Security alert · Interview invite",
+    "head": "WED 16 DEC",
+    "next": "1900  Eat a snack\n2330  Homework block",
+    "focus": "FS schedule reply · Interview step · TEEX funding",
+    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10…",
+    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack…",
+    "comms": "FS schedule reply · Interview step",
     "updated": "upd 1647",
-    "anchor": "▲ 20 min outside in daylight"
+    "anchor": "▲ No-spend day"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -184,5 +176,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "20 min outside in daylight"
+  "anchor": "No-spend day"
 }
