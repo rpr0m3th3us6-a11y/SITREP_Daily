@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-16",
-  "dow": "WED",
-  "label": "WED 16 DEC 2026",
-  "generated": "2026-12-16T16:47:51-06:00",
+  "date": "2026-12-17",
+  "dow": "THU",
+  "label": "THU 17 DEC 2026",
+  "generated": "2026-12-17T16:47:40-06:00",
   "wake": "1700",
   "board": [
     {
@@ -21,26 +21,22 @@
   ],
   "comms": [
     {
-      "what": "Four Seasons schedule request",
-      "note": "Reply on availability: FRI 2300–0700 and an early 2100 start SAT 26 DEC"
-    },
-    {
-      "what": "Job lead: interview step",
-      "note": "micro1 AI interview reminder (starred). Complete it this shift"
+      "what": "Daybreak brief: build failed",
+      "note": "WED final run delivered 0 of 2 docs. Check the pipeline before the next run"
     },
     {
       "what": "Benefits notice",
-      "note": "New plan message in insurer portal + a charge posts next business day. Review tonight"
+      "note": "Wellness program kit reminder (starred). Claim it this shift"
     },
     {
       "what": "Inbox noise",
-      "note": "~20 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
+      "note": "~24 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
     }
   ],
   "focus": [
-    "Reply to Four Seasons schedule request",
-    "Complete micro1 interview step",
-    "TEEX UXO200: VA funding paperwork"
+    "Fix Daybreak brief build",
+    "Housing plan: lease, move, storage",
+    "Split shared accounts + subscriptions"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,79 +80,59 @@
     }
   ],
   "pt": {
-    "title": "Upper Push/Pull",
-    "time": "45",
-    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
+    "title": "Recovery + Zone 2",
+    "time": "40",
+    "line": "30:00 Z2 row · Mobility flow · Big 3",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
-      ],
-      [
         "A",
-        "DB bench press",
-        "4×8"
+        "Zone 2 row",
+        "30:00 conversational pace"
       ],
       [
         "B",
-        "1-arm DB row",
-        "4×10/side, braced on bench"
+        "Mobility flow",
+        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
       ],
       [
         "C",
-        "Half-kneeling KB press",
-        "3×8/side"
-      ],
-      [
-        "D",
-        "Suitcase carry 40#",
-        "4×40m/side (anti-lean core)"
-      ],
-      [
-        "E",
-        "Dead bug + side plank",
-        "3 rounds"
+        "McGill Big 3",
+        "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Reloads & Malfunctions",
-    "time": "20",
-    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
+    "title": "Trigger Control",
+    "time": "15",
+    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
     "drills": [
       [
         "1",
-        "Emergency reload with SIRT mag",
-        "×10"
+        "Wall drill, front sight focus",
+        "×20"
       ],
       [
         "2",
-        "Tap-rack-assess (simulated)",
+        "Dot-on-dot press, no disturbance",
         "×10"
       ],
       [
         "3",
-        "Draw → 1 → reload → 1",
-        "×5"
-      ],
-      [
-        "4",
-        "Slow-perfect reloads, eyes on threat",
-        "×5"
+        "Slow fire on small circle",
+        "×10"
       ]
     ]
   },
-  "quote": "Rebuilding is mostly paperwork and push-ups. Neither one cares how you feel about it, which is the good news.",
+  "quote": "A rebuild is just maintenance done on purpose: tighten one bolt, log it, go to bed on time.",
   "widget": {
-    "head": "WED 16 DEC",
+    "head": "THU 17 DEC",
     "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "FS schedule reply · Interview step · TEEX funding",
-    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10…",
-    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack…",
-    "comms": "FS schedule reply · Interview step",
+    "focus": "Daybreak fix · Housing plan · Split accounts",
+    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flow…",
+    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×10",
+    "comms": "Daybreak build fix · Benefits kit",
     "updated": "upd 1647",
-    "anchor": "▲ No-spend day"
+    "anchor": "▲ Check in with your partner before shift"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -176,5 +152,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "No-spend day"
+  "anchor": "Check in with your partner before shift"
 }
