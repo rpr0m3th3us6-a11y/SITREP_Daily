@@ -1,42 +1,54 @@
 {
   "v": 1,
-  "date": "2026-12-17",
-  "dow": "THU",
-  "label": "THU 17 DEC 2026",
-  "generated": "2026-12-17T16:47:40-06:00",
+  "date": "2026-12-18",
+  "dow": "FRI",
+  "label": "FRI 18 DEC 2026",
+  "generated": "2026-12-18T16:47:40-06:00",
   "wake": "1700",
   "board": [
     {
       "t": "ONGOING",
-      "what": "Weekend: off until FRI 2300 shift"
+      "what": "Weekend: off until 2300 shift"
     },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
+      "t": "2300",
+      "what": "Work shift"
+    },
+    {
+      "t": "2330",
+      "what": "Overnight food order"
+    },
+    {
       "t": "2330",
       "what": "Homework block"
+    },
+    {
+      "t": "SAT 0930",
+      "what": "Biweekly Safety Committee"
     }
   ],
   "comms": [
     {
-      "what": "Daybreak brief: build failed",
-      "note": "WED final run delivered 0 of 2 docs. Check the pipeline before the next run"
+      "what": "Four Seasons: dept schedule",
+      "note": "Week of 21 DEC posted. Check day-off changes against your plans"
     },
     {
-      "what": "Benefits notice",
-      "note": "Wellness program kit reminder (starred). Claim it this shift"
+      "what": "Bill due",
+      "note": "Card statement posted, due 14 JAN, autopay on. Also a year-end pay/benefits review notice"
     },
     {
       "what": "Inbox noise",
-      "note": "~24 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
+      "note": "~20 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
     }
   ],
   "focus": [
-    "Fix Daybreak brief build",
-    "Housing plan: lease, move, storage",
-    "Split shared accounts + subscriptions"
+    "Check 21 DEC work schedule",
+    "Split shared accounts + subscriptions",
+    "Update emergency contacts + beneficiaries"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -80,59 +92,74 @@
     }
   ],
   "pt": {
-    "title": "Recovery + Zone 2",
-    "time": "40",
-    "line": "30:00 Z2 row · Mobility flow · Big 3",
+    "title": "Power + Carry",
+    "time": "45",
+    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
+      ],
+      [
         "A",
-        "Zone 2 row",
-        "30:00 conversational pace"
+        "Barbell deadlift",
+        "5×3 at ~70%, perfect reps only"
       ],
       [
         "B",
-        "Mobility flow",
-        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
+        "EMOM 10",
+        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
       ],
       [
         "C",
+        "Farmer carry",
+        "4×40m heavy DBs"
+      ],
+      [
+        "D",
         "McGill Big 3",
         "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Trigger Control",
-    "time": "15",
-    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
+    "title": "Movement",
+    "time": "20",
+    "line": "Step-off draws ×10 · Moving 9-grid ×3",
     "drills": [
       [
         "1",
-        "Wall drill, front sight focus",
-        "×20"
+        "Lateral step + draw → 1",
+        "×10 each way"
       ],
       [
         "2",
-        "Dot-on-dot press, no disturbance",
+        "Walk-and-shoot, heel-toe, small circle",
         "×10"
       ],
       [
         "3",
-        "Slow fire on small circle",
-        "×10"
+        "9-grid while moving",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Slow-perfect finish",
+        "×5"
       ]
     ]
   },
-  "quote": "A rebuild is just maintenance done on purpose: tighten one bolt, log it, go to bed on time.",
+  "quote": "Rebuilding isn't a comeback montage. It's the same boring rep tomorrow, with slightly better form.",
   "widget": {
-    "head": "THU 17 DEC",
-    "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Daybreak fix · Housing plan · Split accounts",
-    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flow…",
-    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×10",
-    "comms": "Daybreak build fix · Benefits kit",
+    "head": "FRI 18 DEC",
+    "next": "1900  Eat a snack\n2300  Work shift",
+    "focus": "21 DEC sched · Split accounts · Update contacts",
+    "pt": "Power + Carry · Deadlift 5×3 · Swings/Box jump…",
+    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
+    "comms": "21 DEC schedule · Card bill (autopay)",
     "updated": "upd 1647",
-    "anchor": "▲ Check in with your partner before shift"
+    "anchor": "▲ Train before shift. No skips."
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -152,5 +179,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Check in with your partner before shift"
+  "anchor": "Train before shift. No skips."
 }
