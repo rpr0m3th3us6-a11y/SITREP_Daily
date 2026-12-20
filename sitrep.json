@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-19",
-  "dow": "SAT",
-  "label": "SAT 19 DEC 2026",
-  "generated": "2026-12-19T16:49:00-06:00",
+  "date": "2026-12-20",
+  "dow": "SUN",
+  "label": "SUN 20 DEC 2026",
+  "generated": "2026-12-20T16:48:00-06:00",
   "wake": "1700",
   "board": [
     {
@@ -21,22 +21,22 @@
   ],
   "comms": [
     {
-      "what": "Account security alert",
-      "note": "Card issuer flagged a purchase + declines today. Confirm or dispute in the app now"
+      "what": "Flight check-in",
+      "note": "Flight Mon 21 Dec is open for check-in. Do it before shift ends"
     },
     {
-      "what": "Four Seasons payroll notice",
-      "note": "Overnight shift differential correction. Read it, check your next stub"
+      "what": "Daily brief build failed",
+      "note": "Draft stage failed twice on 19 Dec; nothing sent. Check the pipeline"
     },
     {
       "what": "Inbox noise",
-      "note": "~25 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
+      "note": "~24 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
     }
   ],
   "focus": [
-    "Confirm flagged card purchase",
-    "Update emergency contacts + beneficiaries",
-    "Solo budget: rebuild from zero"
+    "Check in for Monday flight",
+    "Fix daily brief pipeline",
+    "Update emergency contacts + beneficiaries"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -80,54 +80,49 @@
     }
   ],
   "pt": {
-    "title": "Long Ruck / Z2",
-    "time": "50",
-    "line": "45:00 incline walk · Core circuit",
+    "title": "Rest + Reset",
+    "time": "15",
+    "line": "Walk the dogs · 15 min mobility",
     "blocks": [
       [
         "A",
-        "Incline treadmill walk",
-        "45:00 Z2 (add light pack if back allows)"
+        "Easy walk",
+        "20-30 min, no watch"
       ],
       [
         "B",
-        "Core circuit ×3",
-        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
+        "Mobility",
+        "15 min, whatever's tight"
       ]
     ]
   },
   "dry": {
-    "title": "One-Handed",
-    "time": "15",
-    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
+    "title": "Mental Rehearsal",
+    "time": "10",
+    "line": "Visualize 10 perfect draws · Weekly AAR",
     "drills": [
       [
         "1",
-        "Strong-hand only on circle",
+        "Eyes-closed visualization, full draw stroke",
         "×10"
       ],
       [
         "2",
-        "Weak-hand only on circle",
-        "×10"
-      ],
-      [
-        "3",
-        "Hand transfer → WHO 1 shot",
-        "×5"
+        "Review the week's par times, set next week's goal",
+        "5 min"
       ]
     ]
   },
-  "quote": "You don't rebuild in a weekend. You rebuild on a Tuesday nobody notices, by doing the next thing right.",
+  "quote": "Rebuilding is mostly paperwork and push-ups. Unglamorous, repeatable, and it works.",
   "widget": {
-    "head": "SAT 19 DEC",
+    "head": "SUN 20 DEC",
     "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Card alert · Update contacts · Solo budget",
-    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core circ…",
-    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
-    "comms": "Card security alert · Pay diff notice",
-    "updated": "upd 1649",
-    "anchor": "▲ Real meal before work"
+    "focus": "Flight check-in · Fix brief · Update contacts",
+    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
+    "dry": "Mental Rehearsal · Visualize 10 perfect draws…",
+    "comms": "Flight check-in · Brief build failed",
+    "updated": "upd 1648",
+    "anchor": "▲ In bed by 1300, phone across the room"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -147,5 +142,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Real meal before work"
+  "anchor": "In bed by 1300, phone across the room"
 }
