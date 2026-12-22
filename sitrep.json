@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-20",
-  "dow": "SUN",
-  "label": "SUN 20 DEC 2026",
-  "generated": "2026-12-20T16:48:00-06:00",
+  "date": "2026-12-22",
+  "dow": "TUE",
+  "label": "TUE 22 DEC 2026",
+  "generated": "2026-12-22T16:47:00-06:00",
   "wake": "1700",
   "board": [
     {
@@ -17,26 +17,38 @@
     {
       "t": "2330",
       "what": "Overnight food order"
+    },
+    {
+      "t": "WED 0000",
+      "what": "Homework block"
+    },
+    {
+      "t": "WED 0700",
+      "what": "Weekend / work block"
+    },
+    {
+      "t": "WED 0900",
+      "what": "Appointment"
     }
   ],
   "comms": [
     {
-      "what": "Flight check-in",
-      "note": "Flight Mon 21 Dec is open for check-in. Do it before shift ends"
+      "what": "Account notice",
+      "note": "Card account alert. Review in the app"
     },
     {
-      "what": "Daily brief build failed",
-      "note": "Draft stage failed twice on 19 Dec; nothing sent. Check the pipeline"
+      "what": "Security check",
+      "note": "Confirm recent new-device sign-ins"
     },
     {
-      "what": "Inbox noise",
-      "note": "~24 of 30 recent threads are job alerts, retail and news. Run an unsubscribe sweep"
+      "what": "Benefits notice",
+      "note": "Update 2027 info before 1 Jan"
     }
   ],
   "focus": [
-    "Check in for Monday flight",
-    "Fix daily brief pipeline",
-    "Update emergency contacts + beneficiaries"
+    "Review account notice",
+    "Confirm new-device sign-ins",
+    "One targeted job app or contact"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -80,49 +92,79 @@
     }
   ],
   "pt": {
-    "title": "Rest + Reset",
-    "time": "15",
-    "line": "Walk the dogs · 15 min mobility",
+    "title": "Engine + Trunk",
+    "time": "40",
+    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
+      ],
+      [
         "A",
-        "Easy walk",
-        "20-30 min, no watch"
+        "Barbell RDL",
+        "4×6 moderate, crisp hinge"
       ],
       [
         "B",
-        "Mobility",
-        "15 min, whatever's tight"
+        "4 rounds",
+        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
+      ],
+      [
+        "C",
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+      ],
+      [
+        "D",
+        "Cooldown",
+        "5 min walk · couch stretch 60s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Mental Rehearsal",
-    "time": "10",
-    "line": "Visualize 10 perfect draws · Weekly AAR",
+    "title": "Draw & Transition",
+    "time": "20",
+    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
     "drills": [
       [
         "1",
-        "Eyes-closed visualization, full draw stroke",
+        "Concealed draw → 1 on dual circle",
         "×10"
       ],
       [
         "2",
-        "Review the week's par times, set next week's goal",
-        "5 min"
+        "Draw → 2 shots on circle",
+        "×5"
+      ],
+      [
+        "3",
+        "9-grid: call 2 random numbers",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Stress block: 10 air squats → draw → 2",
+        "×5"
+      ],
+      [
+        "5",
+        "Slow-perfect finish, 50% speed",
+        "×5"
       ]
     ]
   },
-  "quote": "Rebuilding is mostly paperwork and push-ups. Unglamorous, repeatable, and it works.",
+  "quote": "Progress is boring on purpose: same boots, same hour, one more thing squared away.",
   "widget": {
-    "head": "SUN 20 DEC",
+    "head": "TUE 22 DEC",
     "next": "1900  Eat a snack\n2300  Work shift",
-    "focus": "Flight check-in · Fix brief · Update contacts",
-    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
-    "dry": "Mental Rehearsal · Visualize 10 perfect draws…",
-    "comms": "Flight check-in · Brief build failed",
-    "updated": "upd 1648",
-    "anchor": "▲ In bed by 1300, phone across the room"
+    "focus": "Account notice · Sign-ins · One job app",
+    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4…",
+    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5…",
+    "comms": "Account notice · Security check",
+    "updated": "upd 1647",
+    "anchor": "▲ 10-min reset: room, laundry, dishes"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -142,5 +184,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "In bed by 1300, phone across the room"
+  "anchor": "10-min reset: room, laundry, dishes"
 }
