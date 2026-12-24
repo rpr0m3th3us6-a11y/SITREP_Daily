@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-23",
-  "dow": "WED",
-  "label": "WED 23 DEC 2026",
-  "generated": "2026-12-23T16:50:00-06:00",
+  "date": "2026-12-24",
+  "dow": "THU",
+  "label": "THU 24 DEC 2026",
+  "generated": "2026-12-24T16:47:00-06:00",
   "wake": "1700",
   "board": [
     {
@@ -17,26 +17,30 @@
     {
       "t": "2330",
       "what": "Homework block"
+    },
+    {
+      "t": "FRI ALL DAY",
+      "what": "Payday"
     }
   ],
   "comms": [
     {
-      "what": "Security check",
-      "note": "Confirm new-device sign-ins (Google, LinkedIn)"
+      "what": "Flight check-in",
+      "note": "Check-in open for tomorrow; weather alert, review options"
     },
     {
-      "what": "Job app: AI interview",
-      "note": "Final reminder to complete the interview"
+      "what": "Card charge check",
+      "note": "Issuer flagged a charge; confirm or dispute"
     },
     {
       "what": "Inbox noise",
-      "note": "Retail + alert pileup; 10-min unsubscribe sweep"
+      "note": "Retail + job-alert pileup; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Confirm new-device sign-ins",
-    "Finish job app AI interview",
-    "Clearance reinstatement"
+    "Check in for flight + watch weather",
+    "Confirm flagged card charge",
+    "SDVOSB / VetCert registration"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -80,79 +84,59 @@
     }
   ],
   "pt": {
-    "title": "Upper Push/Pull",
-    "time": "45",
-    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
+    "title": "Recovery + Zone 2",
+    "time": "40",
+    "line": "30:00 Z2 row · Mobility flow · Big 3",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
-      ],
-      [
         "A",
-        "DB bench press",
-        "4×8"
+        "Zone 2 row",
+        "30:00 conversational pace"
       ],
       [
         "B",
-        "1-arm DB row",
-        "4×10/side, braced on bench"
+        "Mobility flow",
+        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
       ],
       [
         "C",
-        "Half-kneeling KB press",
-        "3×8/side"
-      ],
-      [
-        "D",
-        "Suitcase carry 40#",
-        "4×40m/side (anti-lean core)"
-      ],
-      [
-        "E",
-        "Dead bug + side plank",
-        "3 rounds"
+        "McGill Big 3",
+        "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Reloads & Malfunctions",
-    "time": "20",
-    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
+    "title": "Trigger Control",
+    "time": "15",
+    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
     "drills": [
       [
         "1",
-        "Emergency reload with SIRT mag",
-        "×10"
+        "Wall drill, front sight focus",
+        "×20"
       ],
       [
         "2",
-        "Tap-rack-assess (simulated)",
+        "Dot-on-dot press, no disturbance",
         "×10"
       ],
       [
         "3",
-        "Draw → 1 → reload → 1",
-        "×5"
-      ],
-      [
-        "4",
-        "Slow-perfect reloads, eyes on threat",
-        "×5"
+        "Slow fire on small circle",
+        "×10"
       ]
     ]
   },
-  "quote": "You don't rebuild in a day. You rebuild in a lot of ordinary Wednesdays done right.",
+  "quote": "Rebuilding isn't a breakthrough. It's doing the boring part on schedule, holidays included.",
   "widget": {
-    "head": "WED 23 DEC",
+    "head": "THU 24 DEC",
     "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Sign-ins · Job app interview · Clearance",
-    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10…",
-    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack…",
-    "comms": "Security check · Job app interview",
-    "updated": "upd 1650",
-    "anchor": "▲ 20 min outside in daylight"
+    "focus": "Flight check-in · Card charge · VetCert",
+    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flo…",
+    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×…",
+    "comms": "Flight check-in · Card charge check",
+    "updated": "upd 1647",
+    "anchor": "▲ No-spend day"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -172,5 +156,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "20 min outside in daylight"
+  "anchor": "No-spend day"
 }
