@@ -1,11 +1,15 @@
 {
   "v": 1,
-  "date": "2026-12-24",
-  "dow": "THU",
-  "label": "THU 24 DEC 2026",
-  "generated": "2026-12-24T16:47:00-06:00",
+  "date": "2026-12-25",
+  "dow": "FRI",
+  "label": "FRI 25 DEC 2026",
+  "generated": "2026-12-25T16:47:00-06:00",
   "wake": "1700",
   "board": [
+    {
+      "t": "ALL DAY",
+      "what": "Payday"
+    },
     {
       "t": "ONGOING",
       "what": "Weekend / work block"
@@ -15,32 +19,36 @@
       "what": "Eat a snack"
     },
     {
-      "t": "2330",
-      "what": "Homework block"
+      "t": "2300",
+      "what": "Work"
     },
     {
-      "t": "FRI ALL DAY",
-      "what": "Payday"
+      "t": "2330",
+      "what": "Overnight food order"
+    },
+    {
+      "t": "2330",
+      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Flight check-in",
-      "note": "Check-in open for tomorrow; weather alert, review options"
+      "what": "Four Seasons schedule",
+      "note": "Week of 28 Dec posted; check for day-off changes"
     },
     {
-      "what": "Card charge check",
-      "note": "Issuer flagged a charge; confirm or dispute"
+      "what": "Account notice",
+      "note": "New document posted; review when logged in"
     },
     {
       "what": "Inbox noise",
-      "note": "Retail + job-alert pileup; 10-min unsubscribe sweep"
+      "note": "Job-alert + retail pileup; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Check in for flight + watch weather",
-    "Confirm flagged card charge",
-    "SDVOSB / VetCert registration"
+    "Review week-of-28th work schedule",
+    "TEEX UXO200: VA funding paperwork",
+    "Housing plan: lease, move, storage"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,59 +92,74 @@
     }
   ],
   "pt": {
-    "title": "Recovery + Zone 2",
-    "time": "40",
-    "line": "30:00 Z2 row · Mobility flow · Big 3",
+    "title": "Power + Carry",
+    "time": "45",
+    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
+      ],
+      [
         "A",
-        "Zone 2 row",
-        "30:00 conversational pace"
+        "Barbell deadlift",
+        "5×3 at ~70%, perfect reps only"
       ],
       [
         "B",
-        "Mobility flow",
-        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
+        "EMOM 10",
+        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
       ],
       [
         "C",
+        "Farmer carry",
+        "4×40m heavy DBs"
+      ],
+      [
+        "D",
         "McGill Big 3",
         "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Trigger Control",
-    "time": "15",
-    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
+    "title": "Movement",
+    "time": "20",
+    "line": "Step-off draws ×10 · Moving 9-grid ×3",
     "drills": [
       [
         "1",
-        "Wall drill, front sight focus",
-        "×20"
+        "Lateral step + draw → 1",
+        "×10 each way"
       ],
       [
         "2",
-        "Dot-on-dot press, no disturbance",
+        "Walk-and-shoot, heel-toe, small circle",
         "×10"
       ],
       [
         "3",
-        "Slow fire on small circle",
-        "×10"
+        "9-grid while moving",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Slow-perfect finish",
+        "×5"
       ]
     ]
   },
-  "quote": "Rebuilding isn't a breakthrough. It's doing the boring part on schedule, holidays included.",
+  "quote": "The rebuild doesn't care how you feel about it. It just wants the next brick, on time.",
   "widget": {
-    "head": "THU 24 DEC",
-    "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Flight check-in · Card charge · VetCert",
-    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flo…",
-    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×…",
-    "comms": "Flight check-in · Card charge check",
+    "head": "FRI 25 DEC",
+    "next": "1900  Eat a snack\n2300  Work",
+    "focus": "FS schedule · TEEX paperwork · Housing plan",
+    "pt": "Power + Carry · Deadlift 5×3 · Swings/Box jump …",
+    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
+    "comms": "FS schedule · Account notice",
     "updated": "upd 1647",
-    "anchor": "▲ No-spend day"
+    "anchor": "▲ Check in with your partner before shift"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -156,5 +179,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "No-spend day"
+  "anchor": "Check in with your partner before shift"
 }
