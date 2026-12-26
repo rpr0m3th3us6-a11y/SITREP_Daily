@@ -1,19 +1,11 @@
 {
   "v": 1,
-  "date": "2026-12-25",
-  "dow": "FRI",
-  "label": "FRI 25 DEC 2026",
-  "generated": "2026-12-25T16:47:00-06:00",
+  "date": "2026-12-26",
+  "dow": "SAT",
+  "label": "SAT 26 DEC 2026",
+  "generated": "2026-12-26T16:47:00-06:00",
   "wake": "1700",
   "board": [
-    {
-      "t": "ALL DAY",
-      "what": "Payday"
-    },
-    {
-      "t": "ONGOING",
-      "what": "Weekend / work block"
-    },
     {
       "t": "1900",
       "what": "Eat a snack"
@@ -25,30 +17,22 @@
     {
       "t": "2330",
       "what": "Overnight food order"
-    },
-    {
-      "t": "2330",
-      "what": "Homework block"
     }
   ],
   "comms": [
     {
-      "what": "Four Seasons schedule",
-      "note": "Week of 28 Dec posted; check for day-off changes"
-    },
-    {
-      "what": "Account notice",
-      "note": "New document posted; review when logged in"
+      "what": "Admin form",
+      "note": "Action required; 5-min online form, do it tonight"
     },
     {
       "what": "Inbox noise",
-      "note": "Job-alert + retail pileup; 10-min unsubscribe sweep"
+      "note": "Job alerts + retail + news pileup; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Review week-of-28th work schedule",
-    "TEEX UXO200: VA funding paperwork",
-    "Housing plan: lease, move, storage"
+    "Complete pending admin form",
+    "Housing plan: lease, move, storage",
+    "Split shared accounts + subscriptions"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -92,74 +76,54 @@
     }
   ],
   "pt": {
-    "title": "Power + Carry",
-    "time": "45",
-    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
+    "title": "Long Ruck / Z2",
+    "time": "50",
+    "line": "45:00 incline walk · Core circuit",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
-      ],
-      [
         "A",
-        "Barbell deadlift",
-        "5×3 at ~70%, perfect reps only"
+        "Incline treadmill walk",
+        "45:00 Z2 (add light pack if back allows)"
       ],
       [
         "B",
-        "EMOM 10",
-        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
-      ],
-      [
-        "C",
-        "Farmer carry",
-        "4×40m heavy DBs"
-      ],
-      [
-        "D",
-        "McGill Big 3",
-        "standard sets"
+        "Core circuit ×3",
+        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
       ]
     ]
   },
   "dry": {
-    "title": "Movement",
-    "time": "20",
-    "line": "Step-off draws ×10 · Moving 9-grid ×3",
+    "title": "One-Handed",
+    "time": "15",
+    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
     "drills": [
       [
         "1",
-        "Lateral step + draw → 1",
-        "×10 each way"
+        "Strong-hand only on circle",
+        "×10"
       ],
       [
         "2",
-        "Walk-and-shoot, heel-toe, small circle",
+        "Weak-hand only on circle",
         "×10"
       ],
       [
         "3",
-        "9-grid while moving",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Slow-perfect finish",
+        "Hand transfer → WHO 1 shot",
         "×5"
       ]
     ]
   },
-  "quote": "The rebuild doesn't care how you feel about it. It just wants the next brick, on time.",
+  "quote": "Discipline is mostly showing up for the boring part on time and leaving the drama in the truck.",
   "widget": {
-    "head": "FRI 25 DEC",
+    "head": "SAT 26 DEC",
     "next": "1900  Eat a snack\n2300  Work",
-    "focus": "FS schedule · TEEX paperwork · Housing plan",
-    "pt": "Power + Carry · Deadlift 5×3 · Swings/Box jump …",
-    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
-    "comms": "FS schedule · Account notice",
+    "focus": "Admin form · Housing plan · Split accounts",
+    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core circ…",
+    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
+    "comms": "Admin form · Inbox noise",
     "updated": "upd 1647",
-    "anchor": "▲ Check in with your partner before shift"
+    "anchor": "▲ Train before shift. No skips."
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -179,5 +143,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Check in with your partner before shift"
+  "anchor": "Train before shift. No skips."
 }
