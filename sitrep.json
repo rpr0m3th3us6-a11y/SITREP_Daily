@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-26",
-  "dow": "SAT",
-  "label": "SAT 26 DEC 2026",
-  "generated": "2026-12-26T16:47:00-06:00",
+  "date": "2026-12-27",
+  "dow": "SUN",
+  "label": "SUN 27 DEC 2026",
+  "generated": "2026-12-27T16:47:00-06:00",
   "wake": "1700",
   "board": [
     {
@@ -25,14 +25,18 @@
       "note": "Action required; 5-min online form, do it tonight"
     },
     {
+      "what": "Daybreak Brief not sent",
+      "note": "Guard tripped on DTG check; fix before next run"
+    },
+    {
       "what": "Inbox noise",
       "note": "Job alerts + retail + news pileup; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
     "Complete pending admin form",
-    "Housing plan: lease, move, storage",
-    "Split shared accounts + subscriptions"
+    "Split shared accounts + subscriptions",
+    "Update emergency contacts + beneficiaries"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -76,54 +80,49 @@
     }
   ],
   "pt": {
-    "title": "Long Ruck / Z2",
-    "time": "50",
-    "line": "45:00 incline walk · Core circuit",
+    "title": "Rest + Reset",
+    "time": "15",
+    "line": "Walk the dogs · 15 min mobility",
     "blocks": [
       [
         "A",
-        "Incline treadmill walk",
-        "45:00 Z2 (add light pack if back allows)"
+        "Easy walk",
+        "20-30 min, no watch"
       ],
       [
         "B",
-        "Core circuit ×3",
-        "dead bug ×10 · Pallof/side plank 30s/side · glute bridge ×15"
+        "Mobility",
+        "15 min, whatever's tight"
       ]
     ]
   },
   "dry": {
-    "title": "One-Handed",
-    "time": "15",
-    "line": "SHO ×10 · WHO ×10 · Transfer ×5",
+    "title": "Mental Rehearsal",
+    "time": "10",
+    "line": "Visualize 10 perfect draws · Weekly AAR",
     "drills": [
       [
         "1",
-        "Strong-hand only on circle",
+        "Eyes-closed visualization, full draw stroke",
         "×10"
       ],
       [
         "2",
-        "Weak-hand only on circle",
-        "×10"
-      ],
-      [
-        "3",
-        "Hand transfer → WHO 1 shot",
-        "×5"
+        "Review the week's par times, set next week's goal",
+        "5 min"
       ]
     ]
   },
-  "quote": "Discipline is mostly showing up for the boring part on time and leaving the drama in the truck.",
+  "quote": "Rebuilding is just maintenance with a longer to-do list. Work the list, not the mood.",
   "widget": {
-    "head": "SAT 26 DEC",
+    "head": "SUN 27 DEC",
     "next": "1900  Eat a snack\n2300  Work",
-    "focus": "Admin form · Housing plan · Split accounts",
-    "pt": "Long Ruck / Z2 · 45:00 incline walk · Core circ…",
-    "dry": "One-Handed · SHO ×10 · WHO ×10 · Transfer ×5",
-    "comms": "Admin form · Inbox noise",
+    "focus": "Admin form · Split accounts · Emergency contacts",
+    "pt": "Rest + Reset · Walk the dogs · 15 min mobility",
+    "dry": "Mental Rehearsal · Visualize 10 perfect draws ·…",
+    "comms": "Admin form · Daybreak Brief fix",
     "updated": "upd 1647",
-    "anchor": "▲ Train before shift. No skips."
+    "anchor": "▲ Real meal before work"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -143,5 +142,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Train before shift. No skips."
+  "anchor": "Real meal before work"
 }
