@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "date": "2026-12-28",
-  "dow": "MON",
-  "label": "MON 28 DEC 2026",
-  "generated": "2026-12-28T16:47:00-06:00",
+  "date": "2026-12-29",
+  "dow": "TUE",
+  "label": "TUE 29 DEC 2026",
+  "generated": "2026-12-29T16:48:00-06:00",
   "wake": "1700",
   "board": [
     {
@@ -19,28 +19,36 @@
       "what": "Overnight food order"
     },
     {
-      "t": "2330",
+      "t": "WED 0000",
       "what": "Homework block"
+    },
+    {
+      "t": "WED 0700",
+      "what": "Weekend block (thru FRI)"
+    },
+    {
+      "t": "WED 0900",
+      "what": "Appointment"
     }
   ],
   "comms": [
     {
-      "what": "Account security alert",
-      "note": "New sign-in flagged on a linked account; verify it was you tonight"
+      "what": "Benefits notice",
+      "note": "Coverage resets Jan 1; confirm before next visit"
     },
     {
-      "what": "Benefits notice",
-      "note": "2027 coverage resets Jan 1; review before then"
+      "what": "Bill due",
+      "note": "Card statement posted; payment due 25 Jan"
     },
     {
       "what": "Inbox noise",
-      "note": "Job alerts + news + retail pileup; 10-min unsubscribe sweep"
+      "note": "20+ job alerts, news, retail; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Verify sign-in alert on linked account",
-    "Update emergency contacts + beneficiaries",
-    "Solo budget: rebuild from zero"
+    "Review benefits before Jan 1 reset",
+    "Solo budget: rebuild from zero",
+    "Cash buffer: set auto-transfer"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,74 +92,79 @@
     }
   ],
   "pt": {
-    "title": "Lower Strength",
-    "time": "45",
-    "line": "RDL 4×6 · Goblet 3×10 · Split squat 3×8",
+    "title": "Engine + Trunk",
+    "time": "40",
+    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
     "blocks": [
       [
         "W",
         "Warm-up",
-        "5:00 row easy · glute bridge ×10 · bird dog ×6/side"
+        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
       ],
       [
         "A",
         "Barbell RDL",
-        "4×6 moderate, stop 2 reps shy, brace every rep"
+        "4×6 moderate, crisp hinge"
       ],
       [
         "B",
-        "DB goblet squat",
-        "3×10, 3-sec lower"
+        "4 rounds",
+        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
       ],
       [
         "C",
-        "DB split squat",
-        "3×8/side"
+        "McGill Big 3",
+        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
       ],
       [
         "D",
-        "McGill Big 3",
-        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+        "Cooldown",
+        "5 min walk · couch stretch 60s/side"
       ]
     ]
   },
   "dry": {
-    "title": "Draw Fundamentals",
+    "title": "Draw & Transition",
     "time": "20",
-    "line": "Grip/index ×10 · Draw→1 ×10 · Slow-perfect ×5",
+    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
     "drills": [
       [
         "1",
-        "Grip + index from holster, no press",
-        "×10"
-      ],
-      [
-        "2",
         "Concealed draw → 1 on dual circle",
         "×10"
       ],
       [
+        "2",
+        "Draw → 2 shots on circle",
+        "×5"
+      ],
+      [
         "3",
-        "Draw → 1, par 1.75s",
-        "×10"
+        "9-grid: call 2 random numbers",
+        "3 strings of 5"
       ],
       [
         "4",
-        "Slow-perfect draws at 50%",
+        "Stress block: 10 air squats → draw → 2",
+        "×5"
+      ],
+      [
+        "5",
+        "Slow-perfect finish, 50% speed",
         "×5"
       ]
     ]
   },
-  "quote": "Nobody rebuilds in one push. Lay one course of brick a day and keep the line level.",
+  "quote": "Nobody salutes a made bed or a paid bill. Do them anyway; that's how the ground gets solid again.",
   "widget": {
-    "head": "MON 28 DEC",
+    "head": "TUE 29 DEC",
     "next": "1900  Eat a snack\n2300  Work",
-    "focus": "Sign-in alert · Emergency contacts · Solo budget",
-    "pt": "Lower Strength · RDL 4×6 · Goblet 3×10 · Split…",
-    "dry": "Draw Fundamentals · Grip/index ×10 · Draw→1 ×10…",
-    "comms": "Sign-in alert · Benefits notice",
-    "updated": "upd 1647",
-    "anchor": "▲ In bed by 1300, phone across the room"
+    "focus": "Benefits reset · Solo budget · Cash buffer",
+    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4 · M…",
+    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5 · 9-…",
+    "comms": "Benefits reset Jan 1 · Bill due 25 Jan",
+    "updated": "upd 1648",
+    "anchor": "▲ Call or text one friend"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -171,5 +184,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "In bed by 1300, phone across the room"
+  "anchor": "Call or text one friend"
 }
