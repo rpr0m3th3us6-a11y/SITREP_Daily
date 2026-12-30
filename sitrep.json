@@ -1,54 +1,42 @@
 {
   "v": 1,
-  "date": "2026-12-29",
-  "dow": "TUE",
-  "label": "TUE 29 DEC 2026",
-  "generated": "2026-12-29T16:48:00-06:00",
+  "date": "2026-12-30",
+  "dow": "WED",
+  "label": "WED 30 DEC 2026",
+  "generated": "2026-12-30T16:47:45-06:00",
   "wake": "1700",
   "board": [
+    {
+      "t": "ONGOING",
+      "what": "Weekend block (thru FRI)"
+    },
     {
       "t": "1900",
       "what": "Eat a snack"
     },
     {
-      "t": "2300",
-      "what": "Work"
-    },
-    {
       "t": "2330",
-      "what": "Overnight food order"
-    },
-    {
-      "t": "WED 0000",
       "what": "Homework block"
-    },
-    {
-      "t": "WED 0700",
-      "what": "Weekend block (thru FRI)"
-    },
-    {
-      "t": "WED 0900",
-      "what": "Appointment"
     }
   ],
   "comms": [
     {
-      "what": "Benefits notice",
-      "note": "Coverage resets Jan 1; confirm before next visit"
+      "what": "Four Seasons staff skating",
+      "note": "Free Jan 1–3, 6 PM on; reserve if going"
     },
     {
       "what": "Bill due",
-      "note": "Card statement posted; payment due 25 Jan"
+      "note": "Auto-charge next business day; confirm card"
     },
     {
       "what": "Inbox noise",
-      "note": "20+ job alerts, news, retail; 10-min unsubscribe sweep"
+      "note": "15+ job alerts, news, retail; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Review benefits before Jan 1 reset",
-    "Solo budget: rebuild from zero",
-    "Cash buffer: set auto-transfer"
+    "Bill due: confirm card on file",
+    "Cash buffer: set auto-transfer",
+    "One targeted job app or contact"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -92,79 +80,79 @@
     }
   ],
   "pt": {
-    "title": "Engine + Trunk",
-    "time": "40",
-    "line": "RDL 4×6 · Row/KB/Goblet ×4 · McGill Big 3",
+    "title": "Upper Push/Pull",
+    "time": "45",
+    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
     "blocks": [
       [
         "W",
         "Warm-up",
-        "5:00 easy row · glute bridge ×10 · bird dog ×6/side"
+        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
       ],
       [
         "A",
-        "Barbell RDL",
-        "4×6 moderate, crisp hinge"
+        "DB bench press",
+        "4×8"
       ],
       [
         "B",
-        "4 rounds",
-        "250m row · 12 KB swing 40# · 10 goblet squat · 10 box step-up · rest 60s"
+        "1-arm DB row",
+        "4×10/side, braced on bench"
       ],
       [
         "C",
-        "McGill Big 3",
-        "curl-up 5×10s · side plank 3×10s/side · bird dog 6×10s/side"
+        "Half-kneeling KB press",
+        "3×8/side"
       ],
       [
         "D",
-        "Cooldown",
-        "5 min walk · couch stretch 60s/side"
+        "Suitcase carry 40#",
+        "4×40m/side (anti-lean core)"
+      ],
+      [
+        "E",
+        "Dead bug + side plank",
+        "3 rounds"
       ]
     ]
   },
   "dry": {
-    "title": "Draw & Transition",
+    "title": "Reloads & Malfunctions",
     "time": "20",
-    "line": "Draw→1 ×10 · Draw→2 ×5 · 9-grid ×3",
+    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
     "drills": [
       [
         "1",
-        "Concealed draw → 1 on dual circle",
+        "Emergency reload with SIRT mag",
         "×10"
       ],
       [
         "2",
-        "Draw → 2 shots on circle",
-        "×5"
+        "Tap-rack-assess (simulated)",
+        "×10"
       ],
       [
         "3",
-        "9-grid: call 2 random numbers",
-        "3 strings of 5"
-      ],
-      [
-        "4",
-        "Stress block: 10 air squats → draw → 2",
+        "Draw → 1 → reload → 1",
         "×5"
       ],
       [
-        "5",
-        "Slow-perfect finish, 50% speed",
+        "4",
+        "Slow-perfect reloads, eyes on threat",
         "×5"
       ]
     ]
   },
-  "quote": "Nobody salutes a made bed or a paid bill. Do them anyway; that's how the ground gets solid again.",
+  "quote": "Nobody rebuilds in one push. You stack one squared-away day on the last and let the pile do the talking.",
   "widget": {
-    "head": "TUE 29 DEC",
-    "next": "1900  Eat a snack\n2300  Work",
-    "focus": "Benefits reset · Solo budget · Cash buffer",
-    "pt": "Engine + Trunk · RDL 4×6 · Row/KB/Goblet ×4 · M…",
-    "dry": "Draw & Transition · Draw→1 ×10 · Draw→2 ×5 · 9-…",
-    "comms": "Benefits reset Jan 1 · Bill due 25 Jan",
-    "updated": "upd 1648",
-    "anchor": "▲ Call or text one friend"
+    "head": "WED 30 DEC",
+    "next": "1900  Eat a snack\n2330  Homework block",
+    "focus": "Bill check · Cash buffer · One job app",
+    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10…",
+    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack …",
+    "comms": "FS skating Jan 1–3 · Bill due next biz day",
+    "updated": "upd 1647",
+    "anchor": "▲ 10-min reset: room, laundry, dishes"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -184,5 +172,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "Call or text one friend"
+  "anchor": "10-min reset: room, laundry, dishes"
 }
