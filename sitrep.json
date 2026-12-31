@@ -1,14 +1,18 @@
 {
   "v": 1,
-  "date": "2026-12-30",
-  "dow": "WED",
-  "label": "WED 30 DEC 2026",
-  "generated": "2026-12-30T16:47:45-06:00",
+  "date": "2026-12-31",
+  "dow": "THU",
+  "label": "THU 31 DEC 2026",
+  "generated": "2026-12-31T16:47:46-06:00",
   "wake": "1700",
   "board": [
     {
       "t": "ONGOING",
       "what": "Weekend block (thru FRI)"
+    },
+    {
+      "t": "FRI ALL DAY",
+      "what": "Rent due"
     },
     {
       "t": "1900",
@@ -21,21 +25,21 @@
   ],
   "comms": [
     {
-      "what": "Four Seasons staff skating",
-      "note": "Free Jan 1–3, 6 PM on; reserve if going"
+      "what": "Account security check",
+      "note": "Dormant-account activity alert + password change; verify both were you"
     },
     {
-      "what": "Bill due",
-      "note": "Auto-charge next business day; confirm card"
+      "what": "Admin form due",
+      "note": "Action required; complete to keep process moving"
     },
     {
       "what": "Inbox noise",
-      "note": "15+ job alerts, news, retail; 10-min unsubscribe sweep"
+      "note": "20+ job alerts, news, retail; 10-min unsubscribe sweep"
     }
   ],
   "focus": [
-    "Bill due: confirm card on file",
-    "Cash buffer: set auto-transfer",
+    "Rent due FRI: confirm payment set",
+    "Verify account security alerts",
     "One targeted job app or contact"
   ],
   "standing": [
@@ -80,79 +84,59 @@
     }
   ],
   "pt": {
-    "title": "Upper Push/Pull",
-    "time": "45",
-    "line": "DB bench 4×8 · 1-arm row 4×10 · Carries",
+    "title": "Recovery + Zone 2",
+    "time": "40",
+    "line": "30:00 Z2 row · Mobility flow · Big 3",
     "blocks": [
       [
-        "W",
-        "Warm-up",
-        "3:00 row · band/PVC pass-through ×15 · scap push-up ×10"
-      ],
-      [
         "A",
-        "DB bench press",
-        "4×8"
+        "Zone 2 row",
+        "30:00 conversational pace"
       ],
       [
         "B",
-        "1-arm DB row",
-        "4×10/side, braced on bench"
+        "Mobility flow",
+        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
       ],
       [
         "C",
-        "Half-kneeling KB press",
-        "3×8/side"
-      ],
-      [
-        "D",
-        "Suitcase carry 40#",
-        "4×40m/side (anti-lean core)"
-      ],
-      [
-        "E",
-        "Dead bug + side plank",
-        "3 rounds"
+        "McGill Big 3",
+        "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Reloads & Malfunctions",
-    "time": "20",
-    "line": "Reload ×10 · Tap-rack ×10 · Draw→reload→1 ×5",
+    "title": "Trigger Control",
+    "time": "15",
+    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
     "drills": [
       [
         "1",
-        "Emergency reload with SIRT mag",
-        "×10"
+        "Wall drill, front sight focus",
+        "×20"
       ],
       [
         "2",
-        "Tap-rack-assess (simulated)",
+        "Dot-on-dot press, no disturbance",
         "×10"
       ],
       [
         "3",
-        "Draw → 1 → reload → 1",
-        "×5"
-      ],
-      [
-        "4",
-        "Slow-perfect reloads, eyes on threat",
-        "×5"
+        "Slow fire on small circle",
+        "×10"
       ]
     ]
   },
-  "quote": "Nobody rebuilds in one push. You stack one squared-away day on the last and let the pile do the talking.",
+  "quote": "Resolutions are for people waiting on a calendar to tell them when to start. Square away tonight; the year will follow orders.",
   "widget": {
-    "head": "WED 30 DEC",
+    "head": "THU 31 DEC",
     "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Bill check · Cash buffer · One job app",
-    "pt": "Upper Push/Pull · DB bench 4×8 · 1-arm row 4×10…",
-    "dry": "Reloads & Malfunctions · Reload ×10 · Tap-rack …",
-    "comms": "FS skating Jan 1–3 · Bill due next biz day",
+    "focus": "Rent FRI · Account check · One job app",
+    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flo…",
+    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×…",
+    "comms": "Acct security check · Admin form due",
     "updated": "upd 1647",
-    "anchor": "▲ 10-min reset: room, laundry, dishes"
+    "anchor": "▲ 20 min outside in daylight"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -172,5 +156,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "10-min reset: room, laundry, dishes"
+  "anchor": "20 min outside in daylight"
 }
