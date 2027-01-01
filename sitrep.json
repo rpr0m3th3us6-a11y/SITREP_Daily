@@ -1,17 +1,17 @@
 {
   "v": 1,
-  "date": "2026-12-31",
-  "dow": "THU",
-  "label": "THU 31 DEC 2026",
-  "generated": "2026-12-31T16:47:46-06:00",
+  "date": "2027-01-01",
+  "dow": "FRI",
+  "label": "FRI 01 JAN 2027",
+  "generated": "2027-01-01T16:47:59-06:00",
   "wake": "1700",
   "board": [
     {
       "t": "ONGOING",
-      "what": "Weekend block (thru FRI)"
+      "what": "Weekend block (ends 2300)"
     },
     {
-      "t": "FRI ALL DAY",
+      "t": "ALL DAY",
       "what": "Rent due"
     },
     {
@@ -19,28 +19,40 @@
       "what": "Eat a snack"
     },
     {
+      "t": "2300",
+      "what": "Work shift"
+    },
+    {
+      "t": "2330",
+      "what": "Overnight food order"
+    },
+    {
       "t": "2330",
       "what": "Homework block"
+    },
+    {
+      "t": "SAT 0930",
+      "what": "Safety Committee (biweekly)"
     }
   ],
   "comms": [
     {
+      "what": "Payment method failed",
+      "note": "Subscription billing bounced; update card on file today"
+    },
+    {
+      "what": "Four Seasons schedule posted",
+      "note": "Week of 04 JAN; review for day-off changes"
+    },
+    {
       "what": "Account security check",
-      "note": "Dormant-account activity alert + password change; verify both were you"
-    },
-    {
-      "what": "Admin form due",
-      "note": "Action required; complete to keep process moving"
-    },
-    {
-      "what": "Inbox noise",
-      "note": "20+ job alerts, news, retail; 10-min unsubscribe sweep"
+      "note": "Dormant-account activity + password change alerts still unread; verify both were you"
     }
   ],
   "focus": [
-    "Rent due FRI: confirm payment set",
-    "Verify account security alerts",
-    "One targeted job app or contact"
+    "Rent due today: confirm paid",
+    "Fix failed payment card",
+    "Split shared accounts + subscriptions"
   ],
   "standing": [
     "Housing plan: lease, move, storage",
@@ -84,59 +96,74 @@
     }
   ],
   "pt": {
-    "title": "Recovery + Zone 2",
-    "time": "40",
-    "line": "30:00 Z2 row · Mobility flow · Big 3",
+    "title": "Power + Carry",
+    "time": "45",
+    "line": "Deadlift 5×3 · Swings/Box jump EMOM · Farmers",
     "blocks": [
       [
+        "W",
+        "Warm-up",
+        "5:00 row · hip hinge drill ×10 · glute bridge ×10"
+      ],
+      [
         "A",
-        "Zone 2 row",
-        "30:00 conversational pace"
+        "Barbell deadlift",
+        "5×3 at ~70%, perfect reps only"
       ],
       [
         "B",
-        "Mobility flow",
-        "90/90 ×5/side · cat-cow ×10 · couch stretch 60s/side · thoracic open-book ×8"
+        "EMOM 10",
+        "odd: 10 KB swing 40# · even: 5 box jump (step down)"
       ],
       [
         "C",
+        "Farmer carry",
+        "4×40m heavy DBs"
+      ],
+      [
+        "D",
         "McGill Big 3",
         "standard sets"
       ]
     ]
   },
   "dry": {
-    "title": "Trigger Control",
-    "time": "15",
-    "line": "Wall drill ×20 · Dot-on-dot ×10 · Slow fire ×10",
+    "title": "Movement",
+    "time": "20",
+    "line": "Step-off draws ×10 · Moving 9-grid ×3",
     "drills": [
       [
         "1",
-        "Wall drill, front sight focus",
-        "×20"
+        "Lateral step + draw → 1",
+        "×10 each way"
       ],
       [
         "2",
-        "Dot-on-dot press, no disturbance",
+        "Walk-and-shoot, heel-toe, small circle",
         "×10"
       ],
       [
         "3",
-        "Slow fire on small circle",
-        "×10"
+        "9-grid while moving",
+        "3 strings of 5"
+      ],
+      [
+        "4",
+        "Slow-perfect finish",
+        "×5"
       ]
     ]
   },
-  "quote": "Resolutions are for people waiting on a calendar to tell them when to start. Square away tonight; the year will follow orders.",
+  "quote": "New year, same standard: pay the rent, lift the weight, show up on time. The rest is paperwork.",
   "widget": {
-    "head": "THU 31 DEC",
-    "next": "1900  Eat a snack\n2330  Homework block",
-    "focus": "Rent FRI · Account check · One job app",
-    "pt": "Recovery + Zone 2 · 30:00 Z2 row · Mobility flo…",
-    "dry": "Trigger Control · Wall drill ×20 · Dot-on-dot ×…",
-    "comms": "Acct security check · Admin form due",
+    "head": "FRI 01 JAN",
+    "next": "1900  Eat a snack\n2300  Work shift",
+    "focus": "Rent today · Fix card · Split accounts",
+    "pt": "Power + Carry · Deadlift 5×3 · Swings/Box jump …",
+    "dry": "Movement · Step-off draws ×10 · Moving 9-grid ×3",
+    "comms": "Update payment card · FS schedule posted",
     "updated": "upd 1647",
-    "anchor": "▲ 20 min outside in daylight"
+    "anchor": "▲ Real meal before work"
   },
   "standing_parked": [
     "SDVOSB / VetCert registration",
@@ -156,5 +183,5 @@
     "No-spend day",
     "Check in with your partner before shift"
   ],
-  "anchor": "20 min outside in daylight"
+  "anchor": "Real meal before work"
 }
